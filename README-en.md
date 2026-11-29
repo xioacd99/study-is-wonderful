@@ -111,7 +111,7 @@ Within each topic, courses are sorted by English title. Different course version
 - <a id="course-math-08"></a>[CMU · Discrete Differential Geometry](https://www.bilibili.com/BV1RQ4y1Z7HL) <img src="bilibili.svg" alt="Bilibili" height="16">
   > Study curves, surfaces and geometric shapes using discrete points and meshes.
 
-- <a id="course-math-21"></a>[MIT · Discrete Mathematics](https://www.bilibili.com/BV1zh41167Uy) <img src="bilibili.svg" alt="Bilibili" height="16">
+- <a id="course-math-21"></a>[MIT · Discrete Mathematics](https://www.bilibili.com/BV1zh41167Uy) <img src="bilibili.svg" alt="Bilibili" height="16"> · [MIT 6.1200J official lecture videos (Spring 2024, 24 lectures)](https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/video_galleries/lecture-videos/) <img src="icons/mit-seal.png" alt="MIT OpenCourseWare" height="16">
   > Study discrete objects such as logical statements, sets and graphs of points and links.
 
 - <a id="course-math-24"></a>[MIT · Graph Theory and Additive Combinatorics](https://www.bilibili.com/BV1Ei4y1x73V) <img src="bilibili.svg" alt="Bilibili" height="16">

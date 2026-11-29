@@ -111,7 +111,7 @@
 - <a id="course-math-08"></a>[CMU·离散微分几何](https://www.bilibili.com/BV1RQ4y1Z7HL) <img src="bilibili.svg" alt="Bilibili" height="16">
   > 用离散的点和网格来研究曲线、曲面与几何形状。
 
-- <a id="course-math-21"></a>[MIT·离散数学](https://www.bilibili.com/BV1zh41167Uy) <img src="bilibili.svg" alt="Bilibili" height="16">
+- <a id="course-math-21"></a>[MIT·离散数学](https://www.bilibili.com/BV1zh41167Uy) <img src="bilibili.svg" alt="Bilibili" height="16"> · [MIT 6.1200J 官方录像（2024 春季，24 讲）](https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/video_galleries/lecture-videos/) <img src="icons/mit-seal.png" alt="MIT OpenCourseWare" height="16">
   > 研究离散对象，例如逻辑命题、集合和由点线组成的图。
 
 - <a id="course-math-24"></a>[MIT·图论与可加组合学](https://www.bilibili.com/BV1Ei4y1x73V) <img src="bilibili.svg" alt="Bilibili" height="16">
