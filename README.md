@@ -8,7 +8,7 @@
 
 [🧭 打开学习星图 ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[159 门课程](#目录-contents) · [10 个学科](#目录-contents) · [77 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
+[159 门课程](#目录-contents) · [10 个学科](#目录-contents) · [80 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -23,7 +23,7 @@
 <!-- TOC:START -->
 <p align="center">
 <a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (36)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
-<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (77)</a>
+<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (80)</a>
 </p>
 <!-- TOC:END -->
 
@@ -739,6 +739,9 @@
 
 ### 智能体与 AI 编程
 
+- [OpenAI 如何用 Performance Factory 保持 ChatGPT 快速响应](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/) · <img src="icons/openai.png" alt="OpenAI" height="16"> OpenAI
+  > 介绍 Codex 如何接收性能告警、定位回归，并让另一轮独立审查挑战结论，再把修复交给工程师把关。
+
 - [用 GPT-6 系列维护软件](https://developers.openai.com/blog/maintaining-software-with-the-gpt-6-family) · <img src="icons/openai.png" alt="OpenAI" height="16"> OpenAI
   > 分享工程团队如何从清理无用代码或旧功能开关这类小任务入手，让模型协助维护代码库。
 
@@ -809,6 +812,9 @@
 
 ### AI 评测
 
+- [如何构建和维护智能体评测](https://huggingface.co/blog/agentic-evals) · <img src="icons/huggingface.svg" alt="Hugging Face" height="16"> Hugging Face
+  > 用拉曼光谱拟合演示怎么用参考答案、空跑和走捷径的尝试来检验评分器，再读运行轨迹找出真正的失败原因。
+
 - [困惑度与智能](https://openai.com/index/perplexity-and-intelligence/) · <img src="icons/openai.png" alt="OpenAI" height="16"> OpenAI
   > 了解为什么用留出数据上的困惑度衡量预训练进展，以及跨团队比较需要哪些共同条件。
 
@@ -869,6 +875,9 @@
 <a id="工程基础设施-engineering-infrastructure"></a>
 
 ### 工程基础设施
+
+- [大语言模型的可证明推理进展](https://www.anthropic.com/research/provable-inference) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
+  > 介绍 FlashProve 如何在不公开模型权重的情况下证明响应来自指定模型，以及生成证明带来的额外算力开销。
 
 - [Anthropic 如何把 Messages API 迁移到 Rust](https://www.anthropic.com/research/migrating-api-to-rust) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
   > 用影子流量比较 Python 与 Rust 实现，检验正式切换前的接口行为是否一致。
