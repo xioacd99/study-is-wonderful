@@ -8,7 +8,7 @@ Great courses across disciplines. Follow your curiosity.
 
 [🧭 Explore the learning map ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[159 courses](#目录-contents) · [10 subjects](#目录-contents) · [80 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
+[159 courses](#目录-contents) · [10 subjects](#目录-contents) · [81 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -23,7 +23,7 @@ Great courses across disciplines. Follow your curiosity.
 <!-- TOC:START -->
 <p align="center">
 <a href="#数学-math">Math (26)</a> · <a href="#计算机科学-computer-science">Computer Science (57)</a> · <a href="#人工智能-artificial-intelligence">Artificial Intelligence (36)</a> · <a href="#经济学-economics">Economics (4)</a> · <a href="#物理学-physics">Physics (9)</a> · <a href="#心理学-psychology">Psychology (6)</a><br>
-<a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (80)</a>
+<a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (81)</a>
 </p>
 <!-- TOC:END -->
 
@@ -811,6 +811,9 @@ Within each topic, courses are sorted by English title. Different course version
 <a id="ai-评测-ai-evaluation"></a>
 
 ### AI evaluation
+
+- [Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications](https://alignment.anthropic.com/2026/neuron-basis-applications/) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
+  > See how Anthropic uses individual neurons to detect and steer model behavior, and how that approach compares with trained classifiers.
 
 - [How to build and maintain an agentic evaluation](https://huggingface.co/blog/agentic-evals) · <img src="icons/huggingface.svg" alt="Hugging Face" height="16"> Hugging Face
   > A Raman spectrum fitting example shows how to test the grader with a reference solution, a no-op, and a shortcut, then use execution traces to diagnose model failures.

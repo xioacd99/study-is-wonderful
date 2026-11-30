@@ -8,7 +8,7 @@
 
 [🧭 打开学习星图 ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[159 门课程](#目录-contents) · [10 个学科](#目录-contents) · [80 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
+[159 门课程](#目录-contents) · [10 个学科](#目录-contents) · [81 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -23,7 +23,7 @@
 <!-- TOC:START -->
 <p align="center">
 <a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (36)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
-<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (80)</a>
+<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (81)</a>
 </p>
 <!-- TOC:END -->
 
@@ -811,6 +811,9 @@
 <a id="ai-评测-ai-evaluation"></a>
 
 ### AI 评测
+
+- [回到神经元看可解释性（二）：用神经元做安全研究](https://alignment.anthropic.com/2026/neuron-basis-applications/) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
+  > 介绍 Anthropic 如何用单个神经元检测和引导模型行为，并比较这种方法与专门训练的分类器。
 
 - [如何构建和维护智能体评测](https://huggingface.co/blog/agentic-evals) · <img src="icons/huggingface.svg" alt="Hugging Face" height="16"> Hugging Face
   > 用拉曼光谱拟合演示怎么用参考答案、空跑和走捷径的尝试来检验评分器，再读运行轨迹找出真正的失败原因。
