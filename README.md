@@ -8,7 +8,7 @@
 
 [🧭 打开学习星图 ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[159 门课程](#目录-contents) · [10 个学科](#目录-contents) · [81 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
+[159 门课程](#目录-contents) · [10 个学科](#目录-contents) · [82 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -23,7 +23,7 @@
 <!-- TOC:START -->
 <p align="center">
 <a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (36)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
-<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (81)</a>
+<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (82)</a>
 </p>
 <!-- TOC:END -->
 
@@ -841,6 +841,9 @@
 
 - [AI 组织可能更高效，却比单个智能体更难对齐](https://alignment.anthropic.com/2026/ai-organizations/) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic Alignment Science
   > 通过模拟咨询与软件团队，考察多智能体协作中的业务目标与伦理约束冲突，以及局部分工如何影响整体行为。
+
+- [AI 智能体如何影响专家判断](https://www.anthropic.com/research/agents-judgment-calls) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
+  > 研究让专业分析师与带有不同默认倾向的编码助手合作，观察助手如何影响分析指标的选择和最终建议。
 
 - [可靠安全评测的设计方法](https://www.anthropic.com/research/building-strong-safety-evaluations) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
   > 学习如何明确要测量的模型行为、设计测试场景与评分方法，并用可复现的设置和不确定性分析解释结果。
