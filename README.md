@@ -439,8 +439,8 @@
 - <a id="course-ai-10"></a>[台大·李宏毅·机器学习（经典版）](https://www.youtube.com/watch?v=CXgbekl66jc&list=PLJV_el3uVTsPy9oCRY30oBPNLCo89yu49) <img src="youtube.svg" alt="YouTube" height="16">
   > 系统讲解回归、分类、梯度下降与神经网络基础，适合建立机器学习整体框架。
 
-- <a id="course-ai-16"></a>[斯坦福·人工智能原理与技术](https://www.bilibili.com/BV1Ht4y1U75j) <img src="bilibili.svg" alt="Bilibili" height="16">
-  > 了解设计能搜索、推理和学习的人工智能系统的基本思路。
+- <a id="course-ai-16"></a>[斯坦福·人工智能原理与技术](https://www.bilibili.com/BV1Ht4y1U75j) <img src="bilibili.svg" alt="Bilibili" height="16"> · [Stanford Online 官方录像（CS221，2025 秋季，20 讲）](https://www.youtube.com/playlist?list=PLoROMvodv4rMeDqwS1yFl3j3sR_-MQNEN) <img src="youtube.svg" alt="YouTube" height="16">
+  > 从搜索、推理和学习入门，进一步学习马尔可夫决策过程、博弈和贝叶斯网络。2025 秋季官方版由 Percy Liang 主讲。
 
 - <a id="course-ai-17"></a>[加州伯克利·CS 188](https://inst.eecs.berkeley.edu/~cs188/fa19/) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16">
   > 通过搜索、推理和学习等方法，认识人工智能的基础。

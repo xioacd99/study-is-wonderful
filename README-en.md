@@ -439,8 +439,8 @@ Within each topic, courses are sorted by English title. Different course version
 - <a id="course-ai-10"></a>[NTU · Hung-yi Lee · Machine Learning (Classic)](https://www.youtube.com/watch?v=CXgbekl66jc&list=PLJV_el3uVTsPy9oCRY30oBPNLCo89yu49) <img src="youtube.svg" alt="YouTube" height="16">
   > Systematic introduction to regression, classification, gradient descent, and neural network fundamentals.
 
-- <a id="course-ai-16"></a>[Stanford · Principles and Techniques of Artificial Intelligence](https://www.bilibili.com/BV1Ht4y1U75j) <img src="bilibili.svg" alt="Bilibili" height="16">
-  > Explore principles for building AI systems that search, reason and learn.
+- <a id="course-ai-16"></a>[Stanford · Principles and Techniques of Artificial Intelligence](https://www.bilibili.com/BV1Ht4y1U75j) <img src="bilibili.svg" alt="Bilibili" height="16"> · [Stanford Online lecture videos (CS221, Autumn 2025, 20 lectures)](https://www.youtube.com/playlist?list=PLoROMvodv4rMeDqwS1yFl3j3sR_-MQNEN) <img src="youtube.svg" alt="YouTube" height="16">
+  > Learn the basics of search, reasoning, and learning, then explore Markov decision processes, games, and Bayesian networks. Percy Liang teaches the official Autumn 2025 edition.
 
 - <a id="course-ai-17"></a>[UC Berkeley · CS 188](https://inst.eecs.berkeley.edu/~cs188/fa19/) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16">
   > Explore AI foundations through ideas such as search, reasoning and learning.
