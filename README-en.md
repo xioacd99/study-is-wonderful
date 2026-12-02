@@ -8,7 +8,7 @@ Great courses across disciplines. Follow your curiosity.
 
 [🧭 Explore the learning map ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[159 courses](#目录-contents) · [10 subjects](#目录-contents) · [82 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
+[159 courses](#目录-contents) · [10 subjects](#目录-contents) · [85 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -23,7 +23,7 @@ Great courses across disciplines. Follow your curiosity.
 <!-- TOC:START -->
 <p align="center">
 <a href="#数学-math">Math (26)</a> · <a href="#计算机科学-computer-science">Computer Science (57)</a> · <a href="#人工智能-artificial-intelligence">Artificial Intelligence (36)</a> · <a href="#经济学-economics">Economics (4)</a> · <a href="#物理学-physics">Physics (9)</a> · <a href="#心理学-psychology">Psychology (6)</a><br>
-<a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (82)</a>
+<a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (85)</a>
 </p>
 <!-- TOC:END -->
 
@@ -739,6 +739,9 @@ Within each topic, courses are sorted by English title. Different course version
 
 ### Agents and AI coding
 
+- [DR Tulu 2: Training deep research agents in simulated search environments](https://allenai.org/blog/dr-tulu2) · <img src="icons/ai2.png" alt="Ai2" height="16"> Ai2
+  > Builds a local search environment from documents and seed questions, then tests whether the skills learned in simulation transfer to live web research.
+
 - [How OpenAI’s Performance Factory keeps ChatGPT fast](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/) · <img src="icons/openai.png" alt="OpenAI" height="16"> OpenAI
   > Follow a Codex-powered workflow from a performance alert to a proposed fix, with a second review to challenge the diagnosis and engineers overseeing changes.
 
@@ -812,6 +815,9 @@ Within each topic, courses are sorted by English title. Different course version
 
 ### AI evaluation
 
+- [Scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) · <img src="icons/deepmind.png" alt="Google DeepMind" height="16"> Google DeepMind
+  > Shows how to trace extracted data to its source page and check separately whether a reference exists and whether it supports the claim.
+
 - [Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications](https://alignment.anthropic.com/2026/neuron-basis-applications/) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
   > See how Anthropic uses individual neurons to detect and steer model behavior, and how that approach compares with trained classifiers.
 
@@ -881,6 +887,9 @@ Within each topic, courses are sorted by English title. Different course version
 <a id="工程基础设施-engineering-infrastructure"></a>
 
 ### Engineering infrastructure
+
+- [Olmicro: Small, open hybrid language models](https://allenai.org/blog/olmicro) · <img src="icons/ai2.png" alt="Ai2" height="16"> Ai2
+  > Introduces small models that combine recurrent layers with attention, with open training data and intermediate checkpoints for replication and comparison.
 
 - [Progress on provable inference for large language models](https://www.anthropic.com/research/provable-inference) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
   > FlashProve demonstrates how to verify that a response came from a specified model without exposing its weights, and measures the extra compute needed to produce the proof.

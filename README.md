@@ -8,7 +8,7 @@
 
 [🧭 打开学习星图 ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[159 门课程](#目录-contents) · [10 个学科](#目录-contents) · [82 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
+[159 门课程](#目录-contents) · [10 个学科](#目录-contents) · [85 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -23,7 +23,7 @@
 <!-- TOC:START -->
 <p align="center">
 <a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (36)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
-<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (82)</a>
+<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (85)</a>
 </p>
 <!-- TOC:END -->
 
@@ -739,6 +739,9 @@
 
 ### 智能体与 AI 编程
 
+- [DR Tulu 2：在模拟搜索环境中训练深度研究智能体](https://allenai.org/blog/dr-tulu2) · <img src="icons/ai2.png" alt="Ai2" height="16"> Ai2
+  > 从一批文档和种子问题出发搭建本地搜索训练环境，并用真实网页任务检查训练学到的能力能否迁移。
+
 - [OpenAI 如何用 Performance Factory 保持 ChatGPT 快速响应](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/) · <img src="icons/openai.png" alt="OpenAI" height="16"> OpenAI
   > 介绍 Codex 如何接收性能告警、定位回归，并让另一轮独立审查挑战结论，再把修复交给工程师把关。
 
@@ -812,6 +815,9 @@
 
 ### AI 评测
 
+- [用 Google Antigravity 整理论文数据并核查引用](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) · <img src="icons/deepmind.png" alt="Google DeepMind" height="16"> Google DeepMind
+  > 展示如何把论文里的数据追溯到原页，并分开检查文献是否存在、原文是否支持被引用的说法。
+
 - [回到神经元看可解释性（二）：用神经元做安全研究](https://alignment.anthropic.com/2026/neuron-basis-applications/) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
   > 介绍 Anthropic 如何用单个神经元检测和引导模型行为，并比较这种方法与专门训练的分类器。
 
@@ -881,6 +887,9 @@
 <a id="工程基础设施-engineering-infrastructure"></a>
 
 ### 工程基础设施
+
+- [Olmicro：开放的小型混合架构语言模型](https://allenai.org/blog/olmicro) · <img src="icons/ai2.png" alt="Ai2" height="16"> Ai2
+  > 介绍一系列混合循环层和注意力层的小模型，并开放训练数据与中间检查点，方便复现和比较。
 
 - [大语言模型的可证明推理进展](https://www.anthropic.com/research/provable-inference) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
   > 介绍 FlashProve 如何在不公开模型权重的情况下证明响应来自指定模型，以及生成证明带来的额外算力开销。
