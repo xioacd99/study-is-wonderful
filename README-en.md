@@ -8,7 +8,7 @@ Great courses across disciplines. Follow your curiosity.
 
 [🧭 Explore the learning map ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[159 courses](#目录-contents) · [10 subjects](#目录-contents) · [85 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
+[159 courses](#目录-contents) · [10 subjects](#目录-contents) · [88 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -23,7 +23,7 @@ Great courses across disciplines. Follow your curiosity.
 <!-- TOC:START -->
 <p align="center">
 <a href="#数学-math">Math (26)</a> · <a href="#计算机科学-computer-science">Computer Science (57)</a> · <a href="#人工智能-artificial-intelligence">Artificial Intelligence (36)</a> · <a href="#经济学-economics">Economics (4)</a> · <a href="#物理学-physics">Physics (9)</a> · <a href="#心理学-psychology">Psychology (6)</a><br>
-<a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (85)</a>
+<a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (88)</a>
 </p>
 <!-- TOC:END -->
 
@@ -739,6 +739,9 @@ Within each topic, courses are sorted by English title. Different course version
 
 ### Agents and AI coding
 
+- [Finding logic bugs when programs do not crash](https://www.anthropic.com/research/finding-logic-bugs) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
+  > Explains why crash checks miss incorrect results and how reasoning about expected behavior can help review software for logic errors.
+
 - [DR Tulu 2: Training deep research agents in simulated search environments](https://allenai.org/blog/dr-tulu2) · <img src="icons/ai2.png" alt="Ai2" height="16"> Ai2
   > Builds a local search environment from documents and seed questions, then tests whether the skills learned in simulation transfer to live web research.
 
@@ -888,6 +891,9 @@ Within each topic, courses are sorted by English title. Different course version
 
 ### Engineering infrastructure
 
+- [Reducing decision-model latency for agent security](https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA
+  > Uses pre-execution safety checks as an example of single-decision models and compares how long the checks take on different hardware.
+
 - [Olmicro: Small, open hybrid language models](https://allenai.org/blog/olmicro) · <img src="icons/ai2.png" alt="Ai2" height="16"> Ai2
   > Introduces small models that combine recurrent layers with attention, with open training data and intermediate checkpoints for replication and comparison.
 
@@ -969,6 +975,9 @@ Within each topic, courses are sorted by English title. Different course version
 <a id="科研与工程应用-science-and-engineering-applications"></a>
 
 ### Science and engineering applications
+
+- [Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) · <img src="icons/google.png" alt="Google" height="16"> Google
+  > Introduces separate models for live voice interaction and speech translation, and explains why response time matters in a conversation.
 
 - [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA / Hugging Face
   > Explains how synthetic tables and charts with structured labels train a document parser, and how speculative decoding speeds up output.

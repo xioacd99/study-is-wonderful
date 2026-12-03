@@ -8,7 +8,7 @@
 
 [🧭 打开学习星图 ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[159 门课程](#目录-contents) · [10 个学科](#目录-contents) · [85 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
+[159 门课程](#目录-contents) · [10 个学科](#目录-contents) · [88 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -23,7 +23,7 @@
 <!-- TOC:START -->
 <p align="center">
 <a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (36)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
-<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (85)</a>
+<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (88)</a>
 </p>
 <!-- TOC:END -->
 
@@ -739,6 +739,9 @@
 
 ### 智能体与 AI 编程
 
+- [程序没崩也可能算错：用模型发现逻辑缺陷](https://www.anthropic.com/research/finding-logic-bugs) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
+  > 讨论为什么崩溃检测容易漏掉算错、结果不一致等问题，以及如何用预期行为审查这些逻辑缺陷。
+
 - [DR Tulu 2：在模拟搜索环境中训练深度研究智能体](https://allenai.org/blog/dr-tulu2) · <img src="icons/ai2.png" alt="Ai2" height="16"> Ai2
   > 从一批文档和种子问题出发搭建本地搜索训练环境，并用真实网页任务检查训练学到的能力能否迁移。
 
@@ -888,6 +891,9 @@
 
 ### 工程基础设施
 
+- [降低 Agent 安全检查的决策延迟](https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA
+  > 以工具调用前的安全检查为例，介绍只输出一个判断的模型，并比较不同硬件上的等待时间。
+
 - [Olmicro：开放的小型混合架构语言模型](https://allenai.org/blog/olmicro) · <img src="icons/ai2.png" alt="Ai2" height="16"> Ai2
   > 介绍一系列混合循环层和注意力层的小模型，并开放训练数据与中间检查点，方便复现和比较。
 
@@ -969,6 +975,9 @@
 <a id="科研与工程应用-science-and-engineering-applications"></a>
 
 ### 科研与工程应用
+
+- [Gemini 4 Live：实时语音与语音翻译](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) · <img src="icons/google.png" alt="Google" height="16"> Google
+  > 介绍用于实时语音交互和跨语言对话的两种模型，以及低延迟如何影响边说边译的体验。
 
 - [Nemotron 3.5 Parse：开放数据、微调与推理提速](https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA / Hugging Face
   > 介绍如何用带结构标注的合成表格和图表训练文档解析器，并用推测解码加快输出。
