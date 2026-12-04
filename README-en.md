@@ -390,8 +390,8 @@ Within each topic, courses are sorted by English title. Different course version
 - <a id="course-ai-35"></a>[Stanford · Robotics](https://www.bilibili.com/BV16s411q7o7) <img src="bilibili.svg" alt="Bilibili" height="16">
   > Explore robotics and the challenge of making robots perceive and act.
 
-- <a id="course-ai-28"></a>[UC Berkeley · Deep Reinforcement Learning](https://www.bilibili.com/BV1fx411S7S8) <img src="bilibili.svg" alt="Bilibili" height="16">
-  > Explore deep reinforcement learning, which combines neural networks with learning from feedback.
+- <a id="course-ai-28"></a>[UC Berkeley CS 185/285 · Deep Reinforcement Learning](https://www.bilibili.com/BV1fx411S7S8) <img src="bilibili.svg" alt="Bilibili" height="16"> · [Spring 2026 course site](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16"> · [Homework 4: RL for Language Models](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/static/homeworks/hw4.pdf) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16">
+  > Sergey Levine’s Spring 2026 course covers imitation learning, policy gradients, offline RL, and LLM post-training. Homework 4 compares using each rollout batch once with reusing it in GRPO.
 
 
 <a id="语言模型与自然语言处理--language-models-and-natural-language-processing"></a>

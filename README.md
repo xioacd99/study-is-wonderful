@@ -390,8 +390,8 @@
 - <a id="course-ai-35"></a>[斯坦福·机器人学](https://www.bilibili.com/BV16s411q7o7) <img src="bilibili.svg" alt="Bilibili" height="16">
   > 了解让机器人感知环境并行动的机器人学。
 
-- <a id="course-ai-28"></a>[加州伯克利·深度强化学习](https://www.bilibili.com/BV1fx411S7S8) <img src="bilibili.svg" alt="Bilibili" height="16">
-  > 探索结合神经网络与反馈学习的深度强化学习。
+- <a id="course-ai-28"></a>[加州伯克利 CS 185/285·深度强化学习](https://www.bilibili.com/BV1fx411S7S8) <img src="bilibili.svg" alt="Bilibili" height="16"> · [2026 春季课程官网](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16"> · [作业 4：大模型强化学习](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/static/homeworks/hw4.pdf) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16">
+  > Sergey Levine 讲授的 2026 春季版，从模仿学习、策略梯度讲到离线强化学习和大模型后训练。作业 4 让你动手比较每批采样只用一次和用 GRPO 重复利用的效果。
 
 
 <a id="语言模型与自然语言处理--language-models-and-natural-language-processing"></a>

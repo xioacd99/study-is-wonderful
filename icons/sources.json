@@ -378,6 +378,7 @@
       "organization": "berkeley",
       "hosts": [
         "inst.eecs.berkeley.edu",
+        "rail.eecs.berkeley.edu",
         "www.eecs189.org"
       ],
       "course_credits": [
