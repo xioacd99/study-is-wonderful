@@ -8,7 +8,7 @@ Great courses across disciplines. Follow your curiosity.
 
 [🧭 Explore the learning map ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[159 courses](#目录-contents) · [10 subjects](#目录-contents) · [88 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
+[159 courses](#目录-contents) · [10 subjects](#目录-contents) · [93 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -23,7 +23,7 @@ Great courses across disciplines. Follow your curiosity.
 <!-- TOC:START -->
 <p align="center">
 <a href="#数学-math">Math (26)</a> · <a href="#计算机科学-computer-science">Computer Science (57)</a> · <a href="#人工智能-artificial-intelligence">Artificial Intelligence (36)</a> · <a href="#经济学-economics">Economics (4)</a> · <a href="#物理学-physics">Physics (9)</a> · <a href="#心理学-psychology">Psychology (6)</a><br>
-<a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (88)</a>
+<a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (93)</a>
 </p>
 <!-- TOC:END -->
 
@@ -407,8 +407,8 @@ Within each topic, courses are sorted by English title. Different course version
 - <a id="course-ai-24"></a>[NTU · Hung-yi Lee · Deep Learning for Human Language Processing](https://www.youtube.com/watch?v=nER51ZyJaCQ&list=PLJV_el3uVTsO07RpBYFsXg-bN5Lu0nhdG) <img src="youtube.svg" alt="YouTube" height="16">
   > Explore deep-learning methods for processing human language.
 
-- <a id="course-ai-04"></a>[Stanford CS336 · Language Modeling from Scratch (Lecture 1)](https://www.youtube.com/watch?v=SQ3fZ1sAqXI) <img src="youtube.svg" alt="YouTube" height="16"> · [Spring 2025 course website](https://cs336.stanford.edu/spring2025/) <img src="icons/stanford-seal.png" alt="Stanford" height="16">
-  > Start exploring how language models are built, beginning with an overview and tokenization. The official course website provides the schedule and five assignments covering implementation basics, systems, scaling laws, data, and alignment and reasoning RL.
+- <a id="course-ai-04"></a>[Stanford CS336 · Language Modeling from Scratch (Lecture 1)](https://www.youtube.com/watch?v=SQ3fZ1sAqXI) <img src="youtube.svg" alt="YouTube" height="16"> · [Spring 2025 course website](https://cs336.stanford.edu/spring2025/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [Spring 2026 course website](https://cs336.stanford.edu/) <img src="icons/stanford-seal.png" alt="Stanford" height="16">
+  > Start exploring how language models are built, beginning with an overview and tokenization. The official course website provides the schedule and five assignments covering implementation basics, systems, scaling laws, data, and alignment and reasoning RL. The Spring 2026 syllabus includes Lecture 16 on RL with verifiable rewards and a related assignment.
 
 - <a id="course-ai-22"></a>[Stanford · Deep Natural Language Processing](https://www.bilibili.com/BV1pt411h7aT) <img src="bilibili.svg" alt="Bilibili" height="16">
   > Explore how neural networks can help computers process language.
@@ -739,6 +739,12 @@ Within each topic, courses are sorted by English title. Different course version
 
 ### Agents and AI coding
 
+- [Using honeytokens to contain AI agents](https://www.anthropic.com/research/honeytokens) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
+  > Explains how decoy signals can flag out-of-scope agent activity and why this safeguard does not replace access isolation.
+
+- [MolmoWeb 2: Training visual web agents with reinforcement learning](https://allenai.org/blog/molmoweb2) · <img src="icons/ai2.png" alt="Ai2" height="16"> Ai2
+  > Introduces open agents that navigate web pages from screenshots and shares models, data, and code for studying longer browsing tasks.
+
 - [Finding logic bugs when programs do not crash](https://www.anthropic.com/research/finding-logic-bugs) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
   > Explains why crash checks miss incorrect results and how reasoning about expected behavior can help review software for logic errors.
 
@@ -890,6 +896,15 @@ Within each topic, courses are sorted by English title. Different course version
 <a id="工程基础设施-engineering-infrastructure"></a>
 
 ### Engineering infrastructure
+
+- [Validating a GPU software stack before hardware arrives](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA Technical Blog
+  > Uses simulated devices on CPU nodes to test Kubernetes scheduling, driver integration, and monitoring before the hardware arrives.
+
+- [vLLM Semantic Router 0.5: Tracing model routing decisions](https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release) · <img src="icons/vllm-mark.png" alt="vLLM" height="16"> vLLM Blog
+  > Explains how the router selects a model and reasoning effort, and records what it chose for later analysis.
+
+- [Combining CUDA Tile and SIMT in one kernel](https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA Technical Blog
+  > Shows how to mix tile operations and SIMT library calls in one GPU kernel, with a matrix factorization example.
 
 - [Reducing decision-model latency for agent security](https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA
   > Uses pre-execution safety checks as an example of single-decision models and compares how long the checks take on different hardware.

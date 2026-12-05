@@ -8,7 +8,7 @@
 
 [🧭 打开学习星图 ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[159 门课程](#目录-contents) · [10 个学科](#目录-contents) · [88 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
+[159 门课程](#目录-contents) · [10 个学科](#目录-contents) · [93 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -23,7 +23,7 @@
 <!-- TOC:START -->
 <p align="center">
 <a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (36)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
-<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (88)</a>
+<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (93)</a>
 </p>
 <!-- TOC:END -->
 
@@ -407,8 +407,8 @@
 - <a id="course-ai-24"></a>[台大·李宏毅·Deep Learning for Human Language Processing](https://www.youtube.com/watch?v=nER51ZyJaCQ&list=PLJV_el3uVTsO07RpBYFsXg-bN5Lu0nhdG) <img src="youtube.svg" alt="YouTube" height="16">
   > 探索用深度学习处理人类语言的方法。
 
-- <a id="course-ai-04"></a>[斯坦福 CS336·从零构建语言模型（第一讲）](https://www.youtube.com/watch?v=SQ3fZ1sAqXI) <img src="youtube.svg" alt="YouTube" height="16"> · [2025 春季课程官网](https://cs336.stanford.edu/spring2025/) <img src="icons/stanford-seal.png" alt="Stanford" height="16">
-  > 从第一讲认识语言模型与分词，开启对大模型构建方法的学习。 官方课程网站提供完整课表和五项作业，覆盖基础实现、系统优化、规模规律、数据处理及对齐与推理强化学习。
+- <a id="course-ai-04"></a>[斯坦福 CS336·从零构建语言模型（第一讲）](https://www.youtube.com/watch?v=SQ3fZ1sAqXI) <img src="youtube.svg" alt="YouTube" height="16"> · [2025 春季课程官网](https://cs336.stanford.edu/spring2025/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [2026 春季课程官网](https://cs336.stanford.edu/) <img src="icons/stanford-seal.png" alt="Stanford" height="16">
+  > 从第一讲认识语言模型与分词，开启对大模型构建方法的学习。 官方课程网站提供完整课表和五项作业，覆盖基础实现、系统优化、规模规律、数据处理及对齐与推理强化学习。 2026 春季课表含第 16 讲「可验证奖励强化学习」及相关作业。
 
 - <a id="course-ai-22"></a>[斯坦福·深度自然语言处理](https://www.bilibili.com/BV1pt411h7aT) <img src="bilibili.svg" alt="Bilibili" height="16">
   > 了解如何用神经网络帮助计算机处理语言。
@@ -739,6 +739,12 @@
 
 ### 智能体与 AI 编程
 
+- [用诱饵标记检测并限制智能体越界](https://www.anthropic.com/research/honeytokens) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
+  > 说明如何用假凭证等诱饵信号检测越界，并讨论这种防护为什么不能替代权限隔离。
+
+- [MolmoWeb 2：用强化学习训练视觉网页智能体](https://allenai.org/blog/molmoweb2) · <img src="icons/ai2.png" alt="Ai2" height="16"> Ai2
+  > 介绍能按截图操作网页的开源智能体，并提供模型、数据和代码，方便复现长流程浏览实验。
+
 - [程序没崩也可能算错：用模型发现逻辑缺陷](https://www.anthropic.com/research/finding-logic-bugs) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
   > 讨论为什么崩溃检测容易漏掉算错、结果不一致等问题，以及如何用预期行为审查这些逻辑缺陷。
 
@@ -890,6 +896,15 @@
 <a id="工程基础设施-engineering-infrastructure"></a>
 
 ### 工程基础设施
+
+- [用 Mokka 在 GPU 到货前验证软件栈](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA Technical Blog
+  > 在 CPU 节点模拟 GPU 等设备，提前测试 Kubernetes 调度、驱动接入和监控流程；这不是 GPU 性能测试。
+
+- [vLLM Semantic Router 0.5：追踪模型路由决策](https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release) · <img src="icons/vllm-mark.png" alt="vLLM" height="16"> vLLM Blog
+  > 说明路由器如何为请求选择模型和推理力度，以及怎样保留决策记录供后续分析。
+
+- [在同一个 CUDA 核函数中混用 Tile 与 SIMT](https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA Technical Blog
+  > 展示如何在同一 GPU 核函数里组合分块计算和逐线程库调用，附带矩阵分解示例。
 
 - [降低 Agent 安全检查的决策延迟](https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA
   > 以工具调用前的安全检查为例，介绍只输出一个判断的模型，并比较不同硬件上的等待时间。
