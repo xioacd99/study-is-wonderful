@@ -8,7 +8,7 @@
 
 [🧭 打开学习星图 ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[159 门课程](#目录-contents) · [10 个学科](#目录-contents) · [93 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
+[159 门课程](#目录-contents) · [10 个学科](#目录-contents) · [96 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -23,7 +23,7 @@
 <!-- TOC:START -->
 <p align="center">
 <a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (36)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
-<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (93)</a>
+<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (96)</a>
 </p>
 <!-- TOC:END -->
 
@@ -824,6 +824,9 @@
 
 ### AI 评测
 
+- [用什么指标衡量前沿模型能力？](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
+  > Anthropic 公开自己的预训练损失趋势，并解释为什么还要另测后训练带来的能力变化。
+
 - [用 Google Antigravity 整理论文数据并核查引用](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) · <img src="icons/deepmind.png" alt="Google DeepMind" height="16"> Google DeepMind
   > 展示如何把论文里的数据追溯到原页，并分开检查文献是否存在、原文是否支持被引用的说法。
 
@@ -896,6 +899,12 @@
 <a id="工程基础设施-engineering-infrastructure"></a>
 
 ### 工程基础设施
+
+- [用 TFU 衡量大规模 GPU 的计算效率](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA Technical Blog
+  > 介绍如何从 Tensor Core 活动和时钟频率估算实际计算利用率，不必为每个模型单独推导 FLOPs。
+
+- [NVIDIA NIM 如何自动寻找高吞吐的推理配置](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA Technical Blog
+  > 比较不同模型和 GPU 上哪些推理配置最有用，并说明为什么吞吐增益并不通用。
 
 - [用 Mokka 在 GPU 到货前验证软件栈](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA Technical Blog
   > 在 CPU 节点模拟 GPU 等设备，提前测试 Kubernetes 调度、驱动接入和监控流程；这不是 GPU 性能测试。
