@@ -8,7 +8,7 @@ Great courses across disciplines. Follow your curiosity.
 
 [🧭 Explore the learning map ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[159 courses](#目录-contents) · [10 subjects](#目录-contents) · [96 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
+[160 courses](#目录-contents) · [10 subjects](#目录-contents) · [96 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -22,7 +22,7 @@ Great courses across disciplines. Follow your curiosity.
 <a id="目录-contents"></a>
 <!-- TOC:START -->
 <p align="center">
-<a href="#数学-math">Math (26)</a> · <a href="#计算机科学-computer-science">Computer Science (57)</a> · <a href="#人工智能-artificial-intelligence">Artificial Intelligence (36)</a> · <a href="#经济学-economics">Economics (4)</a> · <a href="#物理学-physics">Physics (9)</a> · <a href="#心理学-psychology">Psychology (6)</a><br>
+<a href="#数学-math">Math (26)</a> · <a href="#计算机科学-computer-science">Computer Science (57)</a> · <a href="#人工智能-artificial-intelligence">Artificial Intelligence (37)</a> · <a href="#经济学-economics">Economics (4)</a> · <a href="#物理学-physics">Physics (9)</a> · <a href="#心理学-psychology">Psychology (6)</a><br>
 <a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (96)</a>
 </p>
 <!-- TOC:END -->
@@ -384,13 +384,16 @@ Within each topic, courses are sorted by English title. Different course version
 - <a id="course-ai-02"></a>[Stanford CS224R · Deep Reinforcement Learning (Spring 2025)](https://www.bilibili.com/video/BV15E2SB7EzE/) <img src="bilibili.svg" alt="Bilibili" height="16"> · [Official Lecture 1](https://www.youtube.com/watch?v=EvHRQhMX7_w) <img src="youtube.svg" alt="YouTube" height="16">
   > Chelsea Finn introduces imitation learning, policy gradients, actor-critic methods, offline and model-based reinforcement learning, with applications to robots and large language models.
 
+- <a id="course-ai-37"></a>[Stanford CS329Z · Engineering AI Agents (Fall 2026)](https://cs329z.stanford.edu/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [Lecture 4: Tool Use and MCP](https://www.youtube.com/watch?v=s0S38lz6O7M) <img src="youtube.svg" alt="YouTube" height="16">
+  > Build retrieval, tool calling, and agent loops from scratch, then learn how to orchestrate, debug, and evaluate them. Lecture 4 uses MCP and other interfaces to show how models call tools and how to check whether they used them correctly.
+
 - <a id="course-ai-26"></a>[Stanford · Reinforcement Learning](https://www.bilibili.com/BV1sb411s7eQ) <img src="bilibili.svg" alt="Bilibili" height="16">
   > Explore how an agent improves its decisions using feedback from its actions.
 
 - <a id="course-ai-35"></a>[Stanford · Robotics](https://www.bilibili.com/BV16s411q7o7) <img src="bilibili.svg" alt="Bilibili" height="16">
   > Explore robotics and the challenge of making robots perceive and act.
 
-- <a id="course-ai-28"></a>[UC Berkeley CS 185/285 · Deep Reinforcement Learning](https://www.bilibili.com/BV1fx411S7S8) <img src="bilibili.svg" alt="Bilibili" height="16"> · [Spring 2026 course site](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16"> · [Homework 4: RL for Language Models](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/static/homeworks/hw4.pdf) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16">
+- <a id="course-ai-28"></a>[UC Berkeley CS 185/285 · Deep Reinforcement Learning](https://www.bilibili.com/BV1fx411S7S8) <img src="bilibili.svg" alt="Bilibili" height="16"> · [Spring 2026 course site](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16"> · [Homework 4: RL for Language Models](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/static/homeworks/hw4.pdf) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16"> · [Spring 2026 Lecture 1](https://www.youtube.com/watch?v=DD8APgTEix4) <img src="youtube.svg" alt="YouTube" height="16"> · [Spring 2026 Lecture 14: LLM RL](https://www.youtube.com/watch?v=dlpeF1--e0E) <img src="youtube.svg" alt="YouTube" height="16">
   > Sergey Levine’s Spring 2026 course covers imitation learning, policy gradients, offline RL, and LLM post-training. Homework 4 compares using each rollout batch once with reusing it in GRPO.
 
 
@@ -407,7 +410,7 @@ Within each topic, courses are sorted by English title. Different course version
 - <a id="course-ai-24"></a>[NTU · Hung-yi Lee · Deep Learning for Human Language Processing](https://www.youtube.com/watch?v=nER51ZyJaCQ&list=PLJV_el3uVTsO07RpBYFsXg-bN5Lu0nhdG) <img src="youtube.svg" alt="YouTube" height="16">
   > Explore deep-learning methods for processing human language.
 
-- <a id="course-ai-04"></a>[Stanford CS336 · Language Modeling from Scratch (Lecture 1)](https://www.youtube.com/watch?v=SQ3fZ1sAqXI) <img src="youtube.svg" alt="YouTube" height="16"> · [Spring 2025 course website](https://cs336.stanford.edu/spring2025/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [Spring 2026 course website](https://cs336.stanford.edu/) <img src="icons/stanford-seal.png" alt="Stanford" height="16">
+- <a id="course-ai-04"></a>[Stanford CS336 · Language Modeling from Scratch (Lecture 1)](https://www.youtube.com/watch?v=SQ3fZ1sAqXI) <img src="youtube.svg" alt="YouTube" height="16"> · [Spring 2025 course website](https://cs336.stanford.edu/spring2025/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [Spring 2026 course website](https://cs336.stanford.edu/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [Spring 2025 official playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rOY23Y0BoGoBGgQ1zmU_MT_) <img src="youtube.svg" alt="YouTube" height="16"> · [Spring 2026 official playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV) <img src="youtube.svg" alt="YouTube" height="16"> · [Spring 2026 Lecture 16: RLVR](https://www.youtube.com/watch?v=dIFAi87Ws4E) <img src="youtube.svg" alt="YouTube" height="16">
   > Start exploring how language models are built, beginning with an overview and tokenization. The official course website provides the schedule and five assignments covering implementation basics, systems, scaling laws, data, and alignment and reasoning RL. The Spring 2026 syllabus includes Lecture 16 on RL with verifiable rewards and a related assignment.
 
 - <a id="course-ai-22"></a>[Stanford · Deep Natural Language Processing](https://www.bilibili.com/BV1pt411h7aT) <img src="bilibili.svg" alt="Bilibili" height="16">

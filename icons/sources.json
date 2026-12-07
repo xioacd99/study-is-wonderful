@@ -16,6 +16,7 @@
       "organization": "stanford",
       "hosts": [
         "cs336.stanford.edu",
+        "cs329z.stanford.edu",
         "web.stanford.edu"
       ],
       "course_credits": [

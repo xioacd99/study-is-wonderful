@@ -8,7 +8,7 @@
 
 [🧭 打开学习星图 ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[159 门课程](#目录-contents) · [10 个学科](#目录-contents) · [96 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
+[160 门课程](#目录-contents) · [10 个学科](#目录-contents) · [96 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -22,7 +22,7 @@
 <a id="目录-contents"></a>
 <!-- TOC:START -->
 <p align="center">
-<a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (36)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
+<a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (37)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
 <a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (96)</a>
 </p>
 <!-- TOC:END -->
@@ -384,13 +384,16 @@
 - <a id="course-ai-02"></a>[斯坦福 CS224R·深度强化学习（2025 春季）](https://www.bilibili.com/video/BV15E2SB7EzE/) <img src="bilibili.svg" alt="Bilibili" height="16"> · [官方第一讲](https://www.youtube.com/watch?v=EvHRQhMX7_w) <img src="youtube.svg" alt="YouTube" height="16">
   > Chelsea Finn 介绍模仿学习、策略梯度、Actor-Critic、离线与基于模型的强化学习，并讨论这些方法在机器人和大语言模型中的应用。
 
+- <a id="course-ai-37"></a>[斯坦福 CS329Z·AI 智能体工程（2026 秋季）](https://cs329z.stanford.edu/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [第 4 讲：工具调用与 MCP](https://www.youtube.com/watch?v=s0S38lz6O7M) <img src="youtube.svg" alt="YouTube" height="16">
+  > 从零搭建检索、工具调用和智能体循环，再学习如何编排、调试和评测这些组件。第 4 讲用 MCP 等接口说明模型怎样调用工具，以及如何判断它有没有用对。
+
 - <a id="course-ai-26"></a>[斯坦福·强化学习](https://www.bilibili.com/BV1sb411s7eQ) <img src="bilibili.svg" alt="Bilibili" height="16">
   > 了解智能体如何根据行动后的反馈改进决策。
 
 - <a id="course-ai-35"></a>[斯坦福·机器人学](https://www.bilibili.com/BV16s411q7o7) <img src="bilibili.svg" alt="Bilibili" height="16">
   > 了解让机器人感知环境并行动的机器人学。
 
-- <a id="course-ai-28"></a>[加州伯克利 CS 185/285·深度强化学习](https://www.bilibili.com/BV1fx411S7S8) <img src="bilibili.svg" alt="Bilibili" height="16"> · [2026 春季课程官网](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16"> · [作业 4：大模型强化学习](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/static/homeworks/hw4.pdf) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16">
+- <a id="course-ai-28"></a>[加州伯克利 CS 185/285·深度强化学习](https://www.bilibili.com/BV1fx411S7S8) <img src="bilibili.svg" alt="Bilibili" height="16"> · [2026 春季课程官网](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16"> · [作业 4：大模型强化学习](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/static/homeworks/hw4.pdf) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16"> · [2026 春季第 1 讲](https://www.youtube.com/watch?v=DD8APgTEix4) <img src="youtube.svg" alt="YouTube" height="16"> · [2026 春季第 14 讲：大模型强化学习](https://www.youtube.com/watch?v=dlpeF1--e0E) <img src="youtube.svg" alt="YouTube" height="16">
   > Sergey Levine 讲授的 2026 春季版，从模仿学习、策略梯度讲到离线强化学习和大模型后训练。作业 4 让你动手比较每批采样只用一次和用 GRPO 重复利用的效果。
 
 
@@ -407,7 +410,7 @@
 - <a id="course-ai-24"></a>[台大·李宏毅·Deep Learning for Human Language Processing](https://www.youtube.com/watch?v=nER51ZyJaCQ&list=PLJV_el3uVTsO07RpBYFsXg-bN5Lu0nhdG) <img src="youtube.svg" alt="YouTube" height="16">
   > 探索用深度学习处理人类语言的方法。
 
-- <a id="course-ai-04"></a>[斯坦福 CS336·从零构建语言模型（第一讲）](https://www.youtube.com/watch?v=SQ3fZ1sAqXI) <img src="youtube.svg" alt="YouTube" height="16"> · [2025 春季课程官网](https://cs336.stanford.edu/spring2025/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [2026 春季课程官网](https://cs336.stanford.edu/) <img src="icons/stanford-seal.png" alt="Stanford" height="16">
+- <a id="course-ai-04"></a>[斯坦福 CS336·从零构建语言模型（第一讲）](https://www.youtube.com/watch?v=SQ3fZ1sAqXI) <img src="youtube.svg" alt="YouTube" height="16"> · [2025 春季课程官网](https://cs336.stanford.edu/spring2025/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [2026 春季课程官网](https://cs336.stanford.edu/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [2025 春季官方视频](https://www.youtube.com/playlist?list=PLoROMvodv4rOY23Y0BoGoBGgQ1zmU_MT_) <img src="youtube.svg" alt="YouTube" height="16"> · [2026 春季官方视频](https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV) <img src="youtube.svg" alt="YouTube" height="16"> · [2026 春季第 16 讲：可验证奖励强化学习](https://www.youtube.com/watch?v=dIFAi87Ws4E) <img src="youtube.svg" alt="YouTube" height="16">
   > 从第一讲认识语言模型与分词，开启对大模型构建方法的学习。 官方课程网站提供完整课表和五项作业，覆盖基础实现、系统优化、规模规律、数据处理及对齐与推理强化学习。 2026 春季课表含第 16 讲「可验证奖励强化学习」及相关作业。
 
 - <a id="course-ai-22"></a>[斯坦福·深度自然语言处理](https://www.bilibili.com/BV1pt411h7aT) <img src="bilibili.svg" alt="Bilibili" height="16">
