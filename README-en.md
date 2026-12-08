@@ -8,7 +8,7 @@ Great courses across disciplines. Follow your curiosity.
 
 [🧭 Explore the learning map ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[160 courses](#目录-contents) · [10 subjects](#目录-contents) · [100 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
+[162 courses](#目录-contents) · [10 subjects](#目录-contents) · [101 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -22,8 +22,8 @@ Great courses across disciplines. Follow your curiosity.
 <a id="目录-contents"></a>
 <!-- TOC:START -->
 <p align="center">
-<a href="#数学-math">Math (26)</a> · <a href="#计算机科学-computer-science">Computer Science (57)</a> · <a href="#人工智能-artificial-intelligence">Artificial Intelligence (37)</a> · <a href="#经济学-economics">Economics (4)</a> · <a href="#物理学-physics">Physics (9)</a> · <a href="#心理学-psychology">Psychology (6)</a><br>
-<a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (100)</a>
+<a href="#数学-math">Math (26)</a> · <a href="#计算机科学-computer-science">Computer Science (57)</a> · <a href="#人工智能-artificial-intelligence">Artificial Intelligence (39)</a> · <a href="#经济学-economics">Economics (4)</a> · <a href="#物理学-physics">Physics (9)</a> · <a href="#心理学-psychology">Psychology (6)</a><br>
+<a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (101)</a>
 </p>
 <!-- TOC:END -->
 
@@ -393,7 +393,7 @@ Within each topic, courses are sorted by English title. Different course version
 - <a id="course-ai-35"></a>[Stanford · Robotics](https://www.bilibili.com/BV16s411q7o7) <img src="bilibili.svg" alt="Bilibili" height="16">
   > Explore robotics and the challenge of making robots perceive and act.
 
-- <a id="course-ai-28"></a>[UC Berkeley CS 185/285 · Deep Reinforcement Learning](https://www.bilibili.com/BV1fx411S7S8) <img src="bilibili.svg" alt="Bilibili" height="16"> · [Spring 2026 course site](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16"> · [Homework 4: RL for Language Models](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/static/homeworks/hw4.pdf) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16"> · [Spring 2026 Lecture 1](https://www.youtube.com/watch?v=DD8APgTEix4) <img src="youtube.svg" alt="YouTube" height="16"> · [Spring 2026 Lecture 14: LLM RL](https://www.youtube.com/watch?v=dlpeF1--e0E) <img src="youtube.svg" alt="YouTube" height="16">
+- <a id="course-ai-28"></a>[UC Berkeley CS 185/285 · Deep Reinforcement Learning](https://www.bilibili.com/BV1fx411S7S8) <img src="bilibili.svg" alt="Bilibili" height="16"> · [Spring 2026 course site](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16"> · [Homework 4: RL for Language Models](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/static/homeworks/hw4.pdf) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16"> · [Spring 2026 Lecture 1](https://www.youtube.com/watch?v=DD8APgTEix4) <img src="youtube.svg" alt="YouTube" height="16"> · [Spring 2026 Lecture 14: LLM RL](https://www.youtube.com/watch?v=dlpeF1--e0E) <img src="youtube.svg" alt="YouTube" height="16"> · [Spring 2026 Bilibili mirror](https://www.bilibili.com/video/BV16S896YEpK/) <img src="bilibili.svg" alt="Bilibili" height="16">
   > Sergey Levine’s Spring 2026 course covers imitation learning, policy gradients, offline RL, and LLM post-training. Homework 4 compares using each rollout batch once with reusing it in GRPO.
 
 
@@ -442,7 +442,7 @@ Within each topic, courses are sorted by English title. Different course version
 - <a id="course-ai-10"></a>[NTU · Hung-yi Lee · Machine Learning (Classic)](https://www.youtube.com/watch?v=CXgbekl66jc&list=PLJV_el3uVTsPy9oCRY30oBPNLCo89yu49) <img src="youtube.svg" alt="YouTube" height="16">
   > Systematic introduction to regression, classification, gradient descent, and neural network fundamentals.
 
-- <a id="course-ai-16"></a>[Stanford · Principles and Techniques of Artificial Intelligence](https://www.bilibili.com/BV1Ht4y1U75j) <img src="bilibili.svg" alt="Bilibili" height="16"> · [Stanford Online lecture videos (CS221, Autumn 2025, 20 lectures)](https://www.youtube.com/playlist?list=PLoROMvodv4rMeDqwS1yFl3j3sR_-MQNEN) <img src="youtube.svg" alt="YouTube" height="16">
+- <a id="course-ai-16"></a>[Stanford · Principles and Techniques of Artificial Intelligence](https://www.bilibili.com/BV1Ht4y1U75j) <img src="bilibili.svg" alt="Bilibili" height="16"> · [Stanford Online lecture videos (CS221, Autumn 2025, 20 lectures)](https://www.youtube.com/playlist?list=PLoROMvodv4rMeDqwS1yFl3j3sR_-MQNEN) <img src="youtube.svg" alt="YouTube" height="16"> · [Autumn 2025 bilingual-subtitle mirror](https://www.bilibili.com/video/BV17ewizXEbR/) <img src="bilibili.svg" alt="Bilibili" height="16"> · [Autumn 2025 Chinese-dubbed mirror](https://www.bilibili.com/video/BV1kAj26yE5u/) <img src="bilibili.svg" alt="Bilibili" height="16">
   > Learn the basics of search, reasoning, and learning, then explore Markov decision processes, games, and Bayesian networks. Percy Liang teaches the official Autumn 2025 edition.
 
 - <a id="course-ai-17"></a>[UC Berkeley · CS 188](https://inst.eecs.berkeley.edu/~cs188/fa19/) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16">
@@ -473,6 +473,12 @@ Within each topic, courses are sorted by English title. Different course version
 
 - <a id="course-ai-19"></a>[NTU · Hung-yi Lee · Generative Adversarial Networks (2018)](https://www.youtube.com/watch?v=DQNNMiAP5lw&list=PLJV_el3uVTsMq6JEFPW35BCiOQTsoqwNw) <img src="youtube.svg" alt="YouTube" height="16">
   > 2018 updated GAN series exploring training improvements, conditional generation, and distribution alignment.
+
+- <a id="course-ai-39"></a>[Stanford CS312 · Deep Learning Alchemy (Fall 2026)](https://deep-learning-alchemy.github.io/) <img src="icons/stanford-seal.png" alt="Stanford" height="16">
+  > Run small pretraining experiments and learn to predict how optimization and architecture changes affect the result.
+
+- <a id="course-ai-38"></a>[Tongji University · AI for Math](https://www.bilibili.com/video/BV1pQP6zyEju/) <img src="bilibili.svg" alt="Bilibili" height="16"> <img src="icons/tongji-mark.png" alt="Tongji University" height="16">
+  > A series from the School of Mathematical Sciences introducing machine learning, then walking through data preparation, model deployment and training. The first video page includes the series list.
 
 
 <a id="统计结构化学习与应用--statistical-learning-structured-learning-and-applications"></a>
@@ -830,6 +836,9 @@ Within each topic, courses are sorted by English title. Different course version
 
 ### AI evaluation
 
+- [Evaluating document-processing agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/) · <img src="icons/aws-mark.png" alt="AWS" height="16"> AWS
+  > Shows how to check extracted fields with explicit rules and review tool-call traces separately from the final answer.
+
 - [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
   > Anthropic shares its pretraining loss trend and explains why gains from post-training need separate capability tests.
 
@@ -1065,7 +1074,7 @@ Within each topic, courses are sorted by English title. Different course version
 <p align="center"><strong>Universities</strong><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="icons/source-wall-universities-dark.svg">
-  <img src="icons/source-wall-universities.svg" alt="Universities: Caltech, Carnegie Mellon, Cornell University, ETH Zürich, Harvard University, MIT OpenCourseWare, Nanjing University, National Taiwan University, Princeton University, Stanford, Stony Brook, UC Berkeley, University of Cambridge, University of Oxford, Open Yale Courses, Zhejiang University" width="720">
+  <img src="icons/source-wall-universities.svg" alt="Universities: Caltech, Carnegie Mellon, Cornell University, ETH Zürich, Harvard University, MIT OpenCourseWare, Nanjing University, National Taiwan University, Princeton University, Stanford, Stony Brook, Tongji University, UC Berkeley, University of Cambridge, University of Oxford, Open Yale Courses, Zhejiang University" width="720">
 </picture>
 </p>
 <p align="center"><strong>Projects &amp; Platforms</strong><br>
@@ -1077,7 +1086,7 @@ Within each topic, courses are sorted by English title. Different course version
 <p align="center"><strong>Companies</strong><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="icons/source-wall-companies-dark.svg">
-  <img src="icons/source-wall-companies.svg" alt="Companies: Anthropic, Clay, Google, Google Antigravity, Google Cloud, Google DeepMind, Hugging Face, Meta, NVIDIA, OpenAI" width="720">
+  <img src="icons/source-wall-companies.svg" alt="Companies: Amazon Web Services, Anthropic, Clay, Google, Google Antigravity, Google Cloud, Google DeepMind, Hugging Face, Meta, NVIDIA, OpenAI" width="720">
 </picture>
 </p>
 <!-- SOURCES:END -->

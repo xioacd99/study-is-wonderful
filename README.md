@@ -8,7 +8,7 @@
 
 [🧭 打开学习星图 ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[160 门课程](#目录-contents) · [10 个学科](#目录-contents) · [100 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
+[162 门课程](#目录-contents) · [10 个学科](#目录-contents) · [101 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -22,8 +22,8 @@
 <a id="目录-contents"></a>
 <!-- TOC:START -->
 <p align="center">
-<a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (37)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
-<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (100)</a>
+<a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (39)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
+<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (101)</a>
 </p>
 <!-- TOC:END -->
 
@@ -393,7 +393,7 @@
 - <a id="course-ai-35"></a>[斯坦福·机器人学](https://www.bilibili.com/BV16s411q7o7) <img src="bilibili.svg" alt="Bilibili" height="16">
   > 了解让机器人感知环境并行动的机器人学。
 
-- <a id="course-ai-28"></a>[加州伯克利 CS 185/285·深度强化学习](https://www.bilibili.com/BV1fx411S7S8) <img src="bilibili.svg" alt="Bilibili" height="16"> · [2026 春季课程官网](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16"> · [作业 4：大模型强化学习](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/static/homeworks/hw4.pdf) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16"> · [2026 春季第 1 讲](https://www.youtube.com/watch?v=DD8APgTEix4) <img src="youtube.svg" alt="YouTube" height="16"> · [2026 春季第 14 讲：大模型强化学习](https://www.youtube.com/watch?v=dlpeF1--e0E) <img src="youtube.svg" alt="YouTube" height="16">
+- <a id="course-ai-28"></a>[加州伯克利 CS 185/285·深度强化学习](https://www.bilibili.com/BV1fx411S7S8) <img src="bilibili.svg" alt="Bilibili" height="16"> · [2026 春季课程官网](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16"> · [作业 4：大模型强化学习](https://rail.eecs.berkeley.edu/deeprlcourse-sp26/static/homeworks/hw4.pdf) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16"> · [2026 春季第 1 讲](https://www.youtube.com/watch?v=DD8APgTEix4) <img src="youtube.svg" alt="YouTube" height="16"> · [2026 春季第 14 讲：大模型强化学习](https://www.youtube.com/watch?v=dlpeF1--e0E) <img src="youtube.svg" alt="YouTube" height="16"> · [2026 春季 B 站转载](https://www.bilibili.com/video/BV16S896YEpK/) <img src="bilibili.svg" alt="Bilibili" height="16">
   > Sergey Levine 讲授的 2026 春季版，从模仿学习、策略梯度讲到离线强化学习和大模型后训练。作业 4 让你动手比较每批采样只用一次和用 GRPO 重复利用的效果。
 
 
@@ -442,7 +442,7 @@
 - <a id="course-ai-10"></a>[台大·李宏毅·机器学习（经典版）](https://www.youtube.com/watch?v=CXgbekl66jc&list=PLJV_el3uVTsPy9oCRY30oBPNLCo89yu49) <img src="youtube.svg" alt="YouTube" height="16">
   > 系统讲解回归、分类、梯度下降与神经网络基础，适合建立机器学习整体框架。
 
-- <a id="course-ai-16"></a>[斯坦福·人工智能原理与技术](https://www.bilibili.com/BV1Ht4y1U75j) <img src="bilibili.svg" alt="Bilibili" height="16"> · [Stanford Online 官方录像（CS221，2025 秋季，20 讲）](https://www.youtube.com/playlist?list=PLoROMvodv4rMeDqwS1yFl3j3sR_-MQNEN) <img src="youtube.svg" alt="YouTube" height="16">
+- <a id="course-ai-16"></a>[斯坦福·人工智能原理与技术](https://www.bilibili.com/BV1Ht4y1U75j) <img src="bilibili.svg" alt="Bilibili" height="16"> · [Stanford Online 官方录像（CS221，2025 秋季，20 讲）](https://www.youtube.com/playlist?list=PLoROMvodv4rMeDqwS1yFl3j3sR_-MQNEN) <img src="youtube.svg" alt="YouTube" height="16"> · [2025 秋季双语字幕转载](https://www.bilibili.com/video/BV17ewizXEbR/) <img src="bilibili.svg" alt="Bilibili" height="16"> · [2025 秋季中文配音转载](https://www.bilibili.com/video/BV1kAj26yE5u/) <img src="bilibili.svg" alt="Bilibili" height="16">
   > 从搜索、推理和学习入门，进一步学习马尔可夫决策过程、博弈和贝叶斯网络。2025 秋季官方版由 Percy Liang 主讲。
 
 - <a id="course-ai-17"></a>[加州伯克利·CS 188](https://inst.eecs.berkeley.edu/~cs188/fa19/) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16">
@@ -473,6 +473,12 @@
 
 - <a id="course-ai-19"></a>[台大·李宏毅·生成对抗网络 GAN（2018）](https://www.youtube.com/watch?v=DQNNMiAP5lw&list=PLJV_el3uVTsMq6JEFPW35BCiOQTsoqwNw) <img src="youtube.svg" alt="YouTube" height="16">
   > 2018 年更新版 GAN 专题，探讨训练稳定性改进、条件生成与无监督转换方法。
+
+- <a id="course-ai-39"></a>[斯坦福 CS312·深度学习炼金术（2026 秋）](https://deep-learning-alchemy.github.io/) <img src="icons/stanford-seal.png" alt="Stanford" height="16">
+  > 从小规模预训练实验入手，练习在运行之前预测优化器和模型结构改动会带来什么结果。
+
+- <a id="course-ai-38"></a>[同济大学·AI for Math](https://www.bilibili.com/video/BV1pQP6zyEju/) <img src="bilibili.svg" alt="Bilibili" height="16"> <img src="icons/tongji-mark.png" alt="Tongji University" height="16">
+  > 同济数学科学学院团队的系列课，从机器学习基础讲到数据准备、模型部署和训练。首讲页面附合集列表。
 
 
 <a id="统计结构化学习与应用--statistical-learning-structured-learning-and-applications"></a>
@@ -830,6 +836,9 @@
 
 ### AI 评测
 
+- [用 Amazon Bedrock AgentCore 验证文档处理智能体](https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/) · <img src="icons/aws-mark.png" alt="AWS" height="16"> AWS
+  > 介绍怎样用明确规则核对提取字段，并把工具调用轨迹和最终答案分开检查。
+
 - [用什么指标衡量前沿模型能力？](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
   > Anthropic 公开自己的预训练损失趋势，并解释为什么还要另测后训练带来的能力变化。
 
@@ -1065,7 +1074,7 @@
 <p align="center"><strong>大学</strong><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="icons/source-wall-universities-dark.svg">
-  <img src="icons/source-wall-universities.svg" alt="大学: Caltech, Carnegie Mellon, Cornell University, ETH Zürich, Harvard University, MIT OpenCourseWare, Nanjing University, National Taiwan University, Princeton University, Stanford, Stony Brook, UC Berkeley, University of Cambridge, University of Oxford, Open Yale Courses, Zhejiang University" width="720">
+  <img src="icons/source-wall-universities.svg" alt="大学: Caltech, Carnegie Mellon, Cornell University, ETH Zürich, Harvard University, MIT OpenCourseWare, Nanjing University, National Taiwan University, Princeton University, Stanford, Stony Brook, Tongji University, UC Berkeley, University of Cambridge, University of Oxford, Open Yale Courses, Zhejiang University" width="720">
 </picture>
 </p>
 <p align="center"><strong>项目与平台</strong><br>
@@ -1077,7 +1086,7 @@
 <p align="center"><strong>公司</strong><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="icons/source-wall-companies-dark.svg">
-  <img src="icons/source-wall-companies.svg" alt="公司: Anthropic, Clay, Google, Google Antigravity, Google Cloud, Google DeepMind, Hugging Face, Meta, NVIDIA, OpenAI" width="720">
+  <img src="icons/source-wall-companies.svg" alt="公司: Amazon Web Services, Anthropic, Clay, Google, Google Antigravity, Google Cloud, Google DeepMind, Hugging Face, Meta, NVIDIA, OpenAI" width="720">
 </picture>
 </p>
 <!-- SOURCES:END -->

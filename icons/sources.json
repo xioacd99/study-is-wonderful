@@ -17,7 +17,8 @@
       "hosts": [
         "cs336.stanford.edu",
         "cs329z.stanford.edu",
-        "web.stanford.edu"
+        "web.stanford.edu",
+        "deep-learning-alchemy.github.io"
       ],
       "course_credits": [
         {
@@ -1279,6 +1280,47 @@
       ],
       "upstream_sha256": "ec2979557522cbb346bcb36cad5b4f726f9e268faced7a9a22b9847c5a6839e1",
       "format_note": "Selected the official 256px favicon frame and downsampled proportionally to a transparent 160 × 160 PNG without recoloring or cropping."
+    },
+    {
+      "id": "aws",
+      "group": "company",
+      "name": "Amazon Web Services",
+      "organization": "aws",
+      "hosts": [
+        "aws.amazon.com"
+      ],
+      "path": "icons/aws-mark.png",
+      "source": "https://assets.aboutamazon.com/ff/9f/c88d0578474381e7ee1b6d337d23/aws-logo-rgb.png",
+      "brand_reference": "https://press.aboutamazon.com/logos",
+      "header_width": 62,
+      "inline_width": 24,
+      "sha256": "973b94314f5e07c86f2ac83b2faf0f1d1f5c0015d7236eeded21153a1e653006",
+      "upstream_sha256": "0762717e921e1cf1813b7e28d3097b24e564357f7d30d416b3aa2aafcb18f9d3",
+      "format_note": "Official artwork, proportionally downsampled without cropping or recoloring.",
+      "authorization": "Maintainer confirmed permission on 2026-12-08; used solely as source attribution, not endorsement."
+    },
+    {
+      "id": "tongji",
+      "group": "university",
+      "name": "Tongji University",
+      "organization": "tongji",
+      "hosts": [],
+      "path": "icons/tongji-mark.png",
+      "source": "https://www.tongji.edu.cn/images/badge.png",
+      "brand_reference": "https://www.tongji.edu.cn/xxgk1/xxbs1.htm",
+      "header_width": 48,
+      "inline_width": 24,
+      "sha256": "59ea0fa6fd28cb0c430e3b3220e38a2da7180a747fdbb5d9014c8c9666cd4cd4",
+      "upstream_sha256": "960a958b3207547c86b2be37ec2d81377d0df7d1debd9407378f717b683b3497",
+      "format_note": "Official artwork, proportionally downsampled without cropping or recoloring.",
+      "authorization": "Maintainer confirmed permission on 2026-12-08; used solely as source attribution, not endorsement.",
+      "course_credits": [
+        {
+          "course": "course-ai-38",
+          "resource_url": "https://www.bilibili.com/video/BV1pQP6zyEju/",
+          "evidence": "https://www.bilibili.com/video/BV1pQP6zyEju/"
+        }
+      ]
     }
   ],
   "organization_names": {
@@ -1310,6 +1352,8 @@
     "cambridge": "University of Cambridge",
     "nju": "Nanjing University",
     "games": "GAMES",
-    "santa-fe-institute": "Santa Fe Institute"
+    "santa-fe-institute": "Santa Fe Institute",
+    "tongji": "Tongji University",
+    "aws": "Amazon"
   }
 }
