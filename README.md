@@ -8,7 +8,7 @@
 
 [🧭 打开学习星图 ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[160 门课程](#目录-contents) · [10 个学科](#目录-contents) · [97 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
+[160 门课程](#目录-contents) · [10 个学科](#目录-contents) · [100 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -23,7 +23,7 @@
 <!-- TOC:START -->
 <p align="center">
 <a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (37)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
-<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (97)</a>
+<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (100)</a>
 </p>
 <!-- TOC:END -->
 
@@ -742,6 +742,9 @@
 
 ### 智能体与 AI 编程
 
+- [编程智能体能加快社会科学研究吗？](https://www.anthropic.com/research/social-science-rct) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
+  > 随机对照试验发现，编程智能体帮助研究者启动更多项目，但没有测到论文投稿或发表随之增加。
+
 - [用诱饵标记检测并限制智能体越界](https://www.anthropic.com/research/honeytokens) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
   > 说明如何用假凭证等诱饵信号检测越界，并讨论这种防护为什么不能替代权限隔离。
 
@@ -902,6 +905,12 @@
 <a id="工程基础设施-engineering-infrastructure"></a>
 
 ### 工程基础设施
+
+- [vLLM 休眠：给强化学习训练腾出更多显存](https://vllm.ai/blog/2026-12-07-sleep-whole-gpu) · <img src="icons/vllm-mark.png" alt="vLLM" height="16"> vLLM Blog
+  > 讲解采样和训练轮流使用同一组显卡时，如何进一步释放推理占用的显存，以及切换时间和主机内存的代价。
+
+- [Meta 如何用智能体优化广告推理集群](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/) · <img src="icons/meta.png" alt="Meta Engineering" height="16"> Meta Engineering
+  > 介绍智能体如何发现部署参数的优化机会，以及为什么验证建议是否安全比提出建议更难。
 
 - [用 TFU 衡量大规模 GPU 的计算效率](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA Technical Blog
   > 介绍如何从 Tensor Core 活动和时钟频率估算实际计算利用率，不必为每个模型单独推导 FLOPs。

@@ -8,7 +8,7 @@ Great courses across disciplines. Follow your curiosity.
 
 [🧭 Explore the learning map ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[160 courses](#目录-contents) · [10 subjects](#目录-contents) · [97 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
+[160 courses](#目录-contents) · [10 subjects](#目录-contents) · [100 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -23,7 +23,7 @@ Great courses across disciplines. Follow your curiosity.
 <!-- TOC:START -->
 <p align="center">
 <a href="#数学-math">Math (26)</a> · <a href="#计算机科学-computer-science">Computer Science (57)</a> · <a href="#人工智能-artificial-intelligence">Artificial Intelligence (37)</a> · <a href="#经济学-economics">Economics (4)</a> · <a href="#物理学-physics">Physics (9)</a> · <a href="#心理学-psychology">Psychology (6)</a><br>
-<a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (97)</a>
+<a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (100)</a>
 </p>
 <!-- TOC:END -->
 
@@ -742,6 +742,9 @@ Within each topic, courses are sorted by English title. Different course version
 
 ### Agents and AI coding
 
+- [Can Coding Agents Accelerate Social Science?](https://www.anthropic.com/research/social-science-rct) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
+  > A randomized study found that coding agents helped researchers start more projects without a detectable increase in paper submissions or publications.
+
 - [Using honeytokens to contain AI agents](https://www.anthropic.com/research/honeytokens) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
   > Explains how decoy signals can flag out-of-scope agent activity and why this safeguard does not replace access isolation.
 
@@ -902,6 +905,12 @@ Within each topic, courses are sorted by English title. Different course version
 <a id="工程基础设施-engineering-infrastructure"></a>
 
 ### Engineering infrastructure
+
+- [vLLM Sleep: Freeing GPU Memory for RL Training](https://vllm.ai/blog/2026-12-07-sleep-whole-gpu) · <img src="icons/vllm-mark.png" alt="vLLM" height="16"> vLLM Blog
+  > Explains how to give memory back to the trainer when rollout and training share GPUs, and what the extra savings cost in switching time and host memory.
+
+- [How Meta Uses Agents to Tune Its Ads Inference Fleet](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/) · <img src="icons/meta.png" alt="Meta Engineering" height="16"> Meta Engineering
+  > Shows how agents find opportunities to tune serving configurations and why proving those changes safe is harder than proposing them.
 
 - [Measure GPU compute efficiency at scale with NVIDIA Tensor Flop Utilization](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA Technical Blog
   > Shows how Tensor Core activity and clock speed can estimate compute efficiency without a separate FLOP count for every model.
