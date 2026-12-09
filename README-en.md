@@ -8,7 +8,7 @@ Great courses across disciplines. Follow your curiosity.
 
 [🧭 Explore the learning map ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[162 courses](#目录-contents) · [10 subjects](#目录-contents) · [101 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
+[163 courses](#目录-contents) · [10 subjects](#目录-contents) · [101 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -22,7 +22,7 @@ Great courses across disciplines. Follow your curiosity.
 <a id="目录-contents"></a>
 <!-- TOC:START -->
 <p align="center">
-<a href="#数学-math">Math (26)</a> · <a href="#计算机科学-computer-science">Computer Science (57)</a> · <a href="#人工智能-artificial-intelligence">Artificial Intelligence (39)</a> · <a href="#经济学-economics">Economics (4)</a> · <a href="#物理学-physics">Physics (9)</a> · <a href="#心理学-psychology">Psychology (6)</a><br>
+<a href="#数学-math">Math (26)</a> · <a href="#计算机科学-computer-science">Computer Science (57)</a> · <a href="#人工智能-artificial-intelligence">Artificial Intelligence (40)</a> · <a href="#经济学-economics">Economics (4)</a> · <a href="#物理学-physics">Physics (9)</a> · <a href="#心理学-psychology">Psychology (6)</a><br>
 <a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (101)</a>
 </p>
 <!-- TOC:END -->
@@ -450,6 +450,9 @@ Within each topic, courses are sorted by English title. Different course version
 
 - <a id="course-ai-18"></a>[UC Berkeley · CS 189](https://www.eecs189.org/) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16">
   > Explore how models learn from data and how their performance can be assessed.
+
+- <a id="course-ai-40"></a>[Xiamen University · Computer Fundamentals and AI Literacy (Ziyu Lin, 2026)](https://www.bilibili.com/video/BV1eBR1BxEEY/) <img src="bilibili.svg" alt="Bilibili" height="16"> · [Textbook and teaching materials](https://dblab.xmu.edu.cn/post/computer-ai/) <img src="icons/xiamen-seal.png" alt="Xiamen University" height="16">
+  > Ziyu Lin starts with operating systems and office software, then introduces machine learning, language models, agents, and AI tools for office work. The Bilibili course list is linked on the first video page.
 
 
 <a id="深度学习与生成模型--deep-learning-and-generative-models"></a>
@@ -1074,7 +1077,7 @@ Within each topic, courses are sorted by English title. Different course version
 <p align="center"><strong>Universities</strong><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="icons/source-wall-universities-dark.svg">
-  <img src="icons/source-wall-universities.svg" alt="Universities: Caltech, Carnegie Mellon, Cornell University, ETH Zürich, Harvard University, MIT OpenCourseWare, Nanjing University, National Taiwan University, Princeton University, Stanford, Stony Brook, Tongji University, UC Berkeley, University of Cambridge, University of Oxford, Open Yale Courses, Zhejiang University" width="720">
+  <img src="icons/source-wall-universities.svg" alt="Universities: Caltech, Carnegie Mellon, Cornell University, ETH Zürich, Harvard University, MIT OpenCourseWare, Nanjing University, National Taiwan University, Princeton University, Stanford, Stony Brook, Tongji University, UC Berkeley, University of Cambridge, University of Oxford, Xiamen University, Open Yale Courses, Zhejiang University" width="720">
 </picture>
 </p>
 <p align="center"><strong>Projects &amp; Platforms</strong><br>

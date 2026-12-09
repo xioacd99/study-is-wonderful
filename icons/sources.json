@@ -1321,6 +1321,31 @@
           "evidence": "https://www.bilibili.com/video/BV1pQP6zyEju/"
         }
       ]
+    },
+    {
+      "id": "xiamen",
+      "group": "university",
+      "name": "Xiamen University",
+      "organization": "xiamen",
+      "hosts": [
+        "dblab.xmu.edu.cn"
+      ],
+      "path": "icons/xiamen-seal.png",
+      "source": "https://www.xmu.edu.cn/virtual_attach_file.vsb?afc=enR9yZUlnRLmU4nhRG4LlU8M8nfoln3Rnln7UzVkUzVkLmC0gihFp2hmCIa0LYyinSyioSysMR74UlC8UznRMl-PMRlaUzC8U4GiMzM2MzQFL8UDnNWVMRVFolLDM1b/v2veo4Oe_2iigDTJQty0LzGaokyPLRCigtA8pUBcc&tid=1008&nid=1065&e=.jpg",
+      "brand_reference": "https://www.xmu.edu.cn/sdgl/xxbs.htm",
+      "header_width": 48,
+      "inline_width": 24,
+      "sha256": "5727695938dd8dbba78efc5c35a1cb2e1029a224c18d30b1f031eb57fc7031f3",
+      "upstream_sha256": "e1a004193c55aab20cd4c4be64052f82023700758fb976b634a09d4c4fd70387",
+      "format_note": "Official 150×150 seal from the Xiamen University identity page, converted to PNG without cropping, resizing or recoloring.",
+      "authorization": "Maintainer confirmed permission on 2026-12-09; used solely as source attribution, not endorsement.",
+      "course_credits": [
+        {
+          "course": "course-ai-40",
+          "resource_url": "https://www.bilibili.com/video/BV1eBR1BxEEY/",
+          "evidence": "https://www.bilibili.com/video/BV1eBR1BxEEY/"
+        }
+      ]
     }
   ],
   "organization_names": {
@@ -1354,6 +1379,7 @@
     "games": "GAMES",
     "santa-fe-institute": "Santa Fe Institute",
     "tongji": "Tongji University",
-    "aws": "Amazon"
+    "aws": "Amazon",
+    "xiamen": "Xiamen University"
   }
 }

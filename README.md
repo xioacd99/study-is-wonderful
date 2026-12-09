@@ -8,7 +8,7 @@
 
 [🧭 打开学习星图 ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[162 门课程](#目录-contents) · [10 个学科](#目录-contents) · [101 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
+[163 门课程](#目录-contents) · [10 个学科](#目录-contents) · [101 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -22,7 +22,7 @@
 <a id="目录-contents"></a>
 <!-- TOC:START -->
 <p align="center">
-<a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (39)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
+<a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (40)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
 <a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (101)</a>
 </p>
 <!-- TOC:END -->
@@ -450,6 +450,9 @@
 
 - <a id="course-ai-18"></a>[加州伯克利·CS 189](https://www.eecs189.org/) <img src="icons/berkeley-seal.png" alt="UC Berkeley" height="16">
   > 了解如何用数据训练模型，以及怎样判断模型的表现。
+
+- <a id="course-ai-40"></a>[厦门大学·计算机基础与人工智能通识（林子雨，2026）](https://www.bilibili.com/video/BV1eBR1BxEEY/) <img src="bilibili.svg" alt="Bilibili" height="16"> · [教材与教学资料](https://dblab.xmu.edu.cn/post/computer-ai/) <img src="icons/xiamen-seal.png" alt="Xiamen University" height="16">
+  > 林子雨主讲，从操作系统和办公软件入门，再讲机器学习、大模型、智能体和 AI 办公应用。B 站首集页面附合集目录。
 
 
 <a id="深度学习与生成模型--deep-learning-and-generative-models"></a>
@@ -1074,7 +1077,7 @@
 <p align="center"><strong>大学</strong><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="icons/source-wall-universities-dark.svg">
-  <img src="icons/source-wall-universities.svg" alt="大学: Caltech, Carnegie Mellon, Cornell University, ETH Zürich, Harvard University, MIT OpenCourseWare, Nanjing University, National Taiwan University, Princeton University, Stanford, Stony Brook, Tongji University, UC Berkeley, University of Cambridge, University of Oxford, Open Yale Courses, Zhejiang University" width="720">
+  <img src="icons/source-wall-universities.svg" alt="大学: Caltech, Carnegie Mellon, Cornell University, ETH Zürich, Harvard University, MIT OpenCourseWare, Nanjing University, National Taiwan University, Princeton University, Stanford, Stony Brook, Tongji University, UC Berkeley, University of Cambridge, University of Oxford, Xiamen University, Open Yale Courses, Zhejiang University" width="720">
 </picture>
 </p>
 <p align="center"><strong>项目与平台</strong><br>
