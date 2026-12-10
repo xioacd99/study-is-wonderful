@@ -8,7 +8,7 @@
 
 [🧭 打开学习星图 ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[163 门课程](#目录-contents) · [10 个学科](#目录-contents) · [101 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
+[163 门课程](#目录-contents) · [10 个学科](#目录-contents) · [105 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -23,7 +23,7 @@
 <!-- TOC:START -->
 <p align="center">
 <a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (40)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
-<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (101)</a>
+<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (105)</a>
 </p>
 <!-- TOC:END -->
 
@@ -477,7 +477,7 @@
 - <a id="course-ai-19"></a>[台大·李宏毅·生成对抗网络 GAN（2018）](https://www.youtube.com/watch?v=DQNNMiAP5lw&list=PLJV_el3uVTsMq6JEFPW35BCiOQTsoqwNw) <img src="youtube.svg" alt="YouTube" height="16">
   > 2018 年更新版 GAN 专题，探讨训练稳定性改进、条件生成与无监督转换方法。
 
-- <a id="course-ai-39"></a>[斯坦福 CS312·深度学习炼金术（2026 秋）](https://deep-learning-alchemy.github.io/) <img src="icons/stanford-seal.png" alt="Stanford" height="16">
+- <a id="course-ai-39"></a>[斯坦福 CS312·深度学习炼金术（2026 秋）](https://deep-learning-alchemy.github.io/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [官方第 1 讲：通过预测理解深度学习](https://www.youtube.com/watch?v=JLcCYvUawsM) <img src="youtube.svg" alt="YouTube" height="16">
   > 从小规模预训练实验入手，练习在运行之前预测优化器和模型结构改动会带来什么结果。
 
 - <a id="course-ai-38"></a>[同济大学·AI for Math](https://www.bilibili.com/video/BV1pQP6zyEju/) <img src="bilibili.svg" alt="Bilibili" height="16"> <img src="icons/tongji-mark.png" alt="Tongji University" height="16">
@@ -751,6 +751,9 @@
 
 ### 智能体与 AI 编程
 
+- [用 Strands Box 给智能体设置多层隔离](https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/) · <img src="icons/aws-mark.png" alt="AWS" height="16"> AWS
+  > 介绍如何在 AgentCore 上把进程、文件和请求权限分层限制。
+
 - [编程智能体能加快社会科学研究吗？](https://www.anthropic.com/research/social-science-rct) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
   > 随机对照试验发现，编程智能体帮助研究者启动更多项目，但没有测到论文投稿或发表随之增加。
 
@@ -918,6 +921,12 @@
 
 ### 工程基础设施
 
+- [Odyssey 如何在 Amazon EC2 上运行实时世界模型](https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/) · <img src="icons/aws-mark.png" alt="AWS" height="16"> AWS
+  > 用 Odyssey 的部署案例讲解如何为交互式视频生成控制延迟。
+
+- [用 Amazon Ergo 扩展编程智能体推理](https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA Technical Blog
+  > 比较两代 NVIDIA GPU 在编程智能体轨迹上的吞吐与交互速度取舍。
+
 - [vLLM 休眠：给强化学习训练腾出更多显存](https://vllm.ai/blog/2026-12-07-sleep-whole-gpu) · <img src="icons/vllm-mark.png" alt="vLLM" height="16"> vLLM Blog
   > 讲解采样和训练轮流使用同一组显卡时，如何进一步释放推理占用的显存，以及切换时间和主机内存的代价。
 
@@ -1023,6 +1032,9 @@
 <a id="科研与工程应用-science-and-engineering-applications"></a>
 
 ### 科研与工程应用
+
+- [用 Claude 从公开望远镜数据寻找矮行星候选体](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
+  > 展示如何从公开观测资料找出值得继续核对的目标；候选不等于已确认的矮行星。
 
 - [Gemini 4 Live：实时语音与语音翻译](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) · <img src="icons/google.png" alt="Google" height="16"> Google
   > 介绍用于实时语音交互和跨语言对话的两种模型，以及低延迟如何影响边说边译的体验。

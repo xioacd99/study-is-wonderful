@@ -8,7 +8,7 @@ Great courses across disciplines. Follow your curiosity.
 
 [🧭 Explore the learning map ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[163 courses](#目录-contents) · [10 subjects](#目录-contents) · [101 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
+[163 courses](#目录-contents) · [10 subjects](#目录-contents) · [105 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -23,7 +23,7 @@ Great courses across disciplines. Follow your curiosity.
 <!-- TOC:START -->
 <p align="center">
 <a href="#数学-math">Math (26)</a> · <a href="#计算机科学-computer-science">Computer Science (57)</a> · <a href="#人工智能-artificial-intelligence">Artificial Intelligence (40)</a> · <a href="#经济学-economics">Economics (4)</a> · <a href="#物理学-physics">Physics (9)</a> · <a href="#心理学-psychology">Psychology (6)</a><br>
-<a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (101)</a>
+<a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (105)</a>
 </p>
 <!-- TOC:END -->
 
@@ -477,7 +477,7 @@ Within each topic, courses are sorted by English title. Different course version
 - <a id="course-ai-19"></a>[NTU · Hung-yi Lee · Generative Adversarial Networks (2018)](https://www.youtube.com/watch?v=DQNNMiAP5lw&list=PLJV_el3uVTsMq6JEFPW35BCiOQTsoqwNw) <img src="youtube.svg" alt="YouTube" height="16">
   > 2018 updated GAN series exploring training improvements, conditional generation, and distribution alignment.
 
-- <a id="course-ai-39"></a>[Stanford CS312 · Deep Learning Alchemy (Fall 2026)](https://deep-learning-alchemy.github.io/) <img src="icons/stanford-seal.png" alt="Stanford" height="16">
+- <a id="course-ai-39"></a>[Stanford CS312 · Deep Learning Alchemy (Fall 2026)](https://deep-learning-alchemy.github.io/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [Official Lecture 1: Deep Learning by Prediction](https://www.youtube.com/watch?v=JLcCYvUawsM) <img src="youtube.svg" alt="YouTube" height="16">
   > Run small pretraining experiments and learn to predict how optimization and architecture changes affect the result.
 
 - <a id="course-ai-38"></a>[Tongji University · AI for Math](https://www.bilibili.com/video/BV1pQP6zyEju/) <img src="bilibili.svg" alt="Bilibili" height="16"> <img src="icons/tongji-mark.png" alt="Tongji University" height="16">
@@ -751,6 +751,9 @@ Within each topic, courses are sorted by English title. Different course version
 
 ### Agents and AI coding
 
+- [Layered isolation for agents with Strands Box](https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/) · <img src="icons/aws-mark.png" alt="AWS" height="16"> AWS
+  > Shows how to layer process, filesystem, and request restrictions for agents on AgentCore.
+
 - [Can Coding Agents Accelerate Social Science?](https://www.anthropic.com/research/social-science-rct) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
   > A randomized study found that coding agents helped researchers start more projects without a detectable increase in paper submissions or publications.
 
@@ -918,6 +921,12 @@ Within each topic, courses are sorted by English title. Different course version
 
 ### Engineering infrastructure
 
+- [How Odyssey serves a real-time world model on Amazon EC2](https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/) · <img src="icons/aws-mark.png" alt="AWS" height="16"> AWS
+  > Uses Odyssey's deployment to explain how it manages latency for interactive video generation.
+
+- [Scaling coding-agent inference with Amazon Ergo](https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA Technical Blog
+  > Compares throughput and interactivity across two NVIDIA GPU generations using coding-agent traces.
+
 - [vLLM Sleep: Freeing GPU Memory for RL Training](https://vllm.ai/blog/2026-12-07-sleep-whole-gpu) · <img src="icons/vllm-mark.png" alt="vLLM" height="16"> vLLM Blog
   > Explains how to give memory back to the trainer when rollout and training share GPUs, and what the extra savings cost in switching time and host memory.
 
@@ -1023,6 +1032,9 @@ Within each topic, courses are sorted by English title. Different course version
 <a id="科研与工程应用-science-and-engineering-applications"></a>
 
 ### Science and engineering applications
+
+- [Looking for a dwarf planet candidate in public telescope data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
+  > Shows how public observations can surface an object worth checking, without claiming a confirmed dwarf planet.
 
 - [Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) · <img src="icons/google.png" alt="Google" height="16"> Google
   > Introduces separate models for live voice interaction and speech translation, and explains why response time matters in a conversation.
