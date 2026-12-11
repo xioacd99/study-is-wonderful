@@ -8,7 +8,7 @@ Great courses across disciplines. Follow your curiosity.
 
 [🧭 Explore the learning map ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[163 courses](#目录-contents) · [10 subjects](#目录-contents) · [114 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
+[164 courses](#目录-contents) · [10 subjects](#目录-contents) · [115 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -22,8 +22,8 @@ Great courses across disciplines. Follow your curiosity.
 <a id="目录-contents"></a>
 <!-- TOC:START -->
 <p align="center">
-<a href="#数学-math">Math (26)</a> · <a href="#计算机科学-computer-science">Computer Science (57)</a> · <a href="#人工智能-artificial-intelligence">Artificial Intelligence (40)</a> · <a href="#经济学-economics">Economics (4)</a> · <a href="#物理学-physics">Physics (9)</a> · <a href="#心理学-psychology">Psychology (6)</a><br>
-<a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (114)</a>
+<a href="#数学-math">Math (26)</a> · <a href="#计算机科学-computer-science">Computer Science (57)</a> · <a href="#人工智能-artificial-intelligence">Artificial Intelligence (41)</a> · <a href="#经济学-economics">Economics (4)</a> · <a href="#物理学-physics">Physics (9)</a> · <a href="#心理学-psychology">Psychology (6)</a><br>
+<a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (115)</a>
 </p>
 <!-- TOC:END -->
 
@@ -455,6 +455,14 @@ Within each topic, courses are sorted by English title. Different course version
   > Ziyu Lin starts with operating systems and office software, then introduces machine learning, language models, agents, and AI tools for office work. The Bilibili course list is linked on the first video page.
 
 
+<a id="ai-编程与智能体--ai-programming-and-agents"></a>
+
+### AI programming and agents
+
+- <a id="course-ai-41"></a>[Xiamen University · AI Programming and Agent Development (Ziyu Lin, Fall 2026)](https://dblab.xmu.edu.cn/post/ai-programming-agent-2026/) <img src="icons/xiamen-seal.png" alt="Xiamen University" height="16"> · [Companion MOOC (Bilibili)](https://www.bilibili.com/video/BV1Jmbo6BEen/) <img src="bilibili.svg" alt="Bilibili" height="16">
+  > Starts with prompt-, specification-, and workflow-based AI coding, then builds simple agents with LangChain and LangGraph. Includes the official class page and companion MOOC link.
+
+
 <a id="深度学习与生成模型--deep-learning-and-generative-models"></a>
 
 ### Deep learning and generative models
@@ -750,6 +758,9 @@ Within each topic, courses are sorted by English title. Different course version
 <a id="智能体与-ai-编程-agents-and-ai-coding"></a>
 
 ### Agents and AI coding
+
+- [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up) · <img src="icons/ibm-8bar.png" alt="IBM" height="16"> IBM Research
+  > Uses a GitHub watcher to show how to schedule an agent, detect changes, and deliver a summary to team chat.
 
 - [Layered isolation for agents with Strands Box](https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/) · <img src="icons/aws-mark.png" alt="AWS" height="16"> AWS
   > Shows how to layer process, filesystem, and request restrictions for agents on AgentCore.
@@ -1128,7 +1139,7 @@ Within each topic, courses are sorted by English title. Different course version
 <p align="center"><strong>Companies</strong><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="icons/source-wall-companies-dark.svg">
-  <img src="icons/source-wall-companies.svg" alt="Companies: Amazon Web Services, Anthropic, Clay, Google, Google Antigravity, Google Cloud, Google DeepMind, Hugging Face, Meta, NVIDIA, OpenAI" width="720">
+  <img src="icons/source-wall-companies.svg" alt="Companies: Amazon Web Services, Anthropic, Clay, Google, Google Antigravity, Google Cloud, Google DeepMind, Hugging Face, IBM, Meta, NVIDIA, OpenAI" width="720">
 </picture>
 </p>
 <!-- SOURCES:END -->

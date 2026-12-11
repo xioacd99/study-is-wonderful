@@ -1345,7 +1345,7 @@
       "sha256": "5727695938dd8dbba78efc5c35a1cb2e1029a224c18d30b1f031eb57fc7031f3",
       "upstream_sha256": "e1a004193c55aab20cd4c4be64052f82023700758fb976b634a09d4c4fd70387",
       "format_note": "Official 150×150 seal from the Xiamen University identity page, converted to PNG without cropping, resizing or recoloring.",
-      "authorization": "Maintainer confirmed permission on 2026-12-09; used solely as source attribution, not endorsement.",
+      "authorization": "Maintainer confirmed permission for the Computer Fundamentals and AI Literacy resource on 2026-12-09 and for the AI Programming and Agent Development resource on 2026-12-11. Source attribution only, not endorsement.",
       "course_credits": [
         {
           "course": "course-ai-40",
@@ -1353,6 +1353,31 @@
           "evidence": "https://www.bilibili.com/video/BV1eBR1BxEEY/"
         }
       ]
+    },
+    {
+      "id": "ibm",
+      "group": "company",
+      "name": "IBM",
+      "path": "icons/ibm-8bar.png",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg",
+      "brand_reference": "https://www.ibm.com/design/language/ibm-logos/8-bar/",
+      "authorization": "Maintainer confirmed permission on 2026-12-11 for IBM Research CUGA attribution, not endorsement.",
+      "organization": "ibm",
+      "hosts": [
+        "research.ibm.com"
+      ],
+      "credited_paths": [
+        {
+          "host": "huggingface.co",
+          "prefix": "/blog/ibm-research/"
+        }
+      ],
+      "order": 999,
+      "header_width": 68,
+      "inline_width": 24,
+      "sha256": "c4b300d9849a5fb90a253e3f29a792da9e1c7b55da222a3fd96c5f7d75313cee",
+      "upstream_sha256": "e8cf75280cbf46bf015f59859182ecec0c83c1b3d3d03323e151c6e91d4c339c",
+      "format_note": "Rasterized proportionally from the cited SVG to 160 px, without recoloring or cropping."
     }
   ],
   "organization_names": {
@@ -1387,6 +1412,7 @@
     "santa-fe-institute": "Santa Fe Institute",
     "tongji": "Tongji University",
     "aws": "Amazon",
-    "xiamen": "Xiamen University"
+    "xiamen": "Xiamen University",
+    "ibm": "IBM"
   }
 }

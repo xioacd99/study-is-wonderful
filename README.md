@@ -8,7 +8,7 @@
 
 [🧭 打开学习星图 ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[163 门课程](#目录-contents) · [10 个学科](#目录-contents) · [114 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
+[164 门课程](#目录-contents) · [10 个学科](#目录-contents) · [115 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -22,8 +22,8 @@
 <a id="目录-contents"></a>
 <!-- TOC:START -->
 <p align="center">
-<a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (40)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
-<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (114)</a>
+<a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (41)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
+<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (115)</a>
 </p>
 <!-- TOC:END -->
 
@@ -455,6 +455,14 @@
   > 林子雨主讲，从操作系统和办公软件入门，再讲机器学习、大模型、智能体和 AI 办公应用。B 站首集页面附合集目录。
 
 
+<a id="ai-编程与智能体--ai-programming-and-agents"></a>
+
+### AI 编程与智能体
+
+- <a id="course-ai-41"></a>[厦门大学·AI 编程与智能体开发（林子雨，2026 秋）](https://dblab.xmu.edu.cn/post/ai-programming-agent-2026/) <img src="icons/xiamen-seal.png" alt="Xiamen University" height="16"> · [教材配套 MOOC（B站）](https://www.bilibili.com/video/BV1Jmbo6BEen/) <img src="bilibili.svg" alt="Bilibili" height="16">
+  > 从提示词、规范和流程驱动的 AI 编程入手，用 LangChain 和 LangGraph 制作简单智能体。附官方课程主页和教材配套视频入口。
+
+
 <a id="深度学习与生成模型--deep-learning-and-generative-models"></a>
 
 ### 深度学习与生成模型
@@ -750,6 +758,9 @@
 <a id="智能体与-ai-编程-agents-and-ai-coding"></a>
 
 ### 智能体与 AI 编程
+
+- [CUGA 智能体如何定时唤醒并报告结果](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up) · <img src="icons/ibm-8bar.png" alt="IBM" height="16"> IBM Research
+  > 以 GitHub 更新监控为例，演示如何定时启动智能体、找出变化，并把摘要发到团队聊天。
 
 - [用 Strands Box 给智能体设置多层隔离](https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/) · <img src="icons/aws-mark.png" alt="AWS" height="16"> AWS
   > 介绍如何在 AgentCore 上把进程、文件和请求权限分层限制。
@@ -1128,7 +1139,7 @@
 <p align="center"><strong>公司</strong><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="icons/source-wall-companies-dark.svg">
-  <img src="icons/source-wall-companies.svg" alt="公司: Amazon Web Services, Anthropic, Clay, Google, Google Antigravity, Google Cloud, Google DeepMind, Hugging Face, Meta, NVIDIA, OpenAI" width="720">
+  <img src="icons/source-wall-companies.svg" alt="公司: Amazon Web Services, Anthropic, Clay, Google, Google Antigravity, Google Cloud, Google DeepMind, Hugging Face, IBM, Meta, NVIDIA, OpenAI" width="720">
 </picture>
 </p>
 <!-- SOURCES:END -->
