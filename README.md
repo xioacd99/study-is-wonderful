@@ -8,7 +8,7 @@
 
 [🧭 打开学习星图 ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[163 门课程](#目录-contents) · [10 个学科](#目录-contents) · [105 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
+[163 门课程](#目录-contents) · [10 个学科](#目录-contents) · [114 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -23,7 +23,7 @@
 <!-- TOC:START -->
 <p align="center">
 <a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (40)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
-<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (105)</a>
+<a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (114)</a>
 </p>
 <!-- TOC:END -->
 
@@ -477,7 +477,7 @@
 - <a id="course-ai-19"></a>[台大·李宏毅·生成对抗网络 GAN（2018）](https://www.youtube.com/watch?v=DQNNMiAP5lw&list=PLJV_el3uVTsMq6JEFPW35BCiOQTsoqwNw) <img src="youtube.svg" alt="YouTube" height="16">
   > 2018 年更新版 GAN 专题，探讨训练稳定性改进、条件生成与无监督转换方法。
 
-- <a id="course-ai-39"></a>[斯坦福 CS312·深度学习炼金术（2026 秋）](https://deep-learning-alchemy.github.io/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [官方第 1 讲：通过预测理解深度学习](https://www.youtube.com/watch?v=JLcCYvUawsM) <img src="youtube.svg" alt="YouTube" height="16">
+- <a id="course-ai-39"></a>[斯坦福 CS312·深度学习炼金术（2026 秋）](https://deep-learning-alchemy.github.io/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [官方第 1 讲：通过预测理解深度学习](https://www.youtube.com/watch?v=JLcCYvUawsM) <img src="youtube.svg" alt="YouTube" height="16"> · [官方第 8 讲：时序混合（LSTM、注意力与状态空间模型）](https://www.youtube.com/watch?v=9lrkGaHZbJk) <img src="youtube.svg" alt="YouTube" height="16">
   > 从小规模预训练实验入手，练习在运行之前预测优化器和模型结构改动会带来什么结果。
 
 - <a id="course-ai-38"></a>[同济大学·AI for Math](https://www.bilibili.com/video/BV1pQP6zyEju/) <img src="bilibili.svg" alt="Bilibili" height="16"> <img src="icons/tongji-mark.png" alt="Tongji University" height="16">
@@ -842,6 +842,12 @@
 
 ### AI 评测
 
+- [怎样测试智能体的记忆能不能找回答案？](https://huggingface.co/blog/recall-eval) · <img src="icons/huggingface.svg" alt="Hugging Face" height="16"> Hugging Face
+  > 用真实编码对话生成带证据的问答，检查记忆系统找回的片段能否回答问题。
+
+- [预训练数据如何影响模型对齐](https://alignment.anthropic.com/2026/pretraining-misalignment/) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
+  > 用数据对照实验讨论风险行为如何在预训练中出现，以及为什么只看后训练的结果不够。
+
 - [用 Amazon Bedrock AgentCore 验证文档处理智能体](https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/) · <img src="icons/aws-mark.png" alt="AWS" height="16"> AWS
   > 介绍怎样用明确规则核对提取字段，并把工具调用轨迹和最终答案分开检查。
 
@@ -920,6 +926,21 @@
 <a id="工程基础设施-engineering-infrastructure"></a>
 
 ### 工程基础设施
+
+- [用 NCCL 运行诊断排查通信问题](https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA Technical Blog
+  > 用链路带宽测试与运行状态对照，定位多卡通信慢在网卡、链路还是配置。
+
+- [用 MockOptix 给 OptiX 应用做单元测试](https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA Technical Blog
+  > 不运行真实 GPU 渲染，先验证主机代码是否按预期调用 OptiX，并检查失败路径。
+
+- [vLLM 上的 ZAYA1.5：一次前向完成起草和校验](https://vllm-project.github.io/2026/12/10/zaya1.5-8b-diffusion.html) · <img src="icons/vllm-mark.png" alt="vLLM" height="16"> vLLM
+  > 介绍同一套模型权重如何在一次前向里校验当前草稿、生成下一批候选词元。
+
+- [用 Google Cloud TPU 预训练下一代 Olmo](https://huggingface.co/blog/allenai/google-cloud-neurips) · <img src="icons/ai2.png" alt="Ai2" height="16"> Ai2
+  > 记录 Ai2 把 Olmo 训练迁到 TPU 时面临的系统适配与架构取舍。
+
+- [Nemotron 模型背后的开放训练数据](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) · <img src="icons/nvidia.svg" alt="NVIDIA" height="16"> NVIDIA / Hugging Face
+  > 按训练阶段梳理公开数据集，说明预训练、后训练与合成数据分别起什么作用。
 
 - [Odyssey 如何在 Amazon EC2 上运行实时世界模型](https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/) · <img src="icons/aws-mark.png" alt="AWS" height="16"> AWS
   > 用 Odyssey 的部署案例讲解如何为交互式视频生成控制延迟。
@@ -1032,6 +1053,12 @@
 <a id="科研与工程应用-science-and-engineering-applications"></a>
 
 ### 科研与工程应用
+
+- [马自达和 OpenAI 如何用 Astra 辅助汽车设计](https://openai.com/index/mazda-openai-automotive-design-astra/) · <img src="icons/openai.png" alt="OpenAI" height="16"> OpenAI
+  > 展示智能体怎样配合仿真和代理模型筛选候选设计，再用仿真验证结果。
+
+- [用 AI 从冷冻电镜数据重建分子结构](https://openai.com/index/reconstructing-molecular-structures-with-ai/) · <img src="icons/openai.png" alt="OpenAI" height="16"> OpenAI
+  > 通过 CryoAnalysisBench 介绍如何评测模型从实验数据重建分子结构，不把评测结果等同于日常实验表现。
 
 - [用 Claude 从公开望远镜数据寻找矮行星候选体](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) · <img src="icons/anthropic.png" alt="Anthropic" height="16"> Anthropic
   > 展示如何从公开观测资料找出值得继续核对的目标；候选不等于已确认的矮行星。

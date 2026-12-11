@@ -774,6 +774,12 @@
       "organization": "ai2",
       "hosts": [
         "allenai.org"
+      ],
+      "credited_paths": [
+        {
+          "host": "huggingface.co",
+          "prefix": "/blog/allenai/"
+        }
       ]
     },
     {
@@ -929,7 +935,8 @@
       "source": "https://raw.githubusercontent.com/vllm-project/media-kit/refs/heads/main/vLLM-Logo.svg",
       "organization": "vllm",
       "hosts": [
-        "vllm.ai"
+        "vllm.ai",
+        "vllm-project.github.io"
       ],
       "path": "icons/vllm-mark.png",
       "brand_reference": "https://github.com/vllm-project/media-kit",
