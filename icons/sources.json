@@ -1231,12 +1231,22 @@
       "group": "university",
       "name": "Nanjing University",
       "organization": "nju",
-      "hosts": [],
+      "hosts": ["jyywiki.cn"],
       "course_credits": [
         {
           "course": "course-cs-25",
           "resource_url": "https://space.bilibili.com/202224425/channel/collectiondetail?sid=192498",
           "evidence": "https://jyywiki.cn/OS/2022/slides/21.slides.html"
+        },
+        {
+          "course": "course-cs-25",
+          "resource_url": "https://space.bilibili.com/202224425/lists/7587348",
+          "evidence": "https://jyywiki.cn/OS/2026/"
+        },
+        {
+          "course": "course-cs-25",
+          "resource_url": "https://jyywiki.cn/OS/2026/",
+          "evidence": "https://jyywiki.cn/OS/2026/"
         }
       ],
       "path": "icons/nju-mark.png",

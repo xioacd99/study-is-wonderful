@@ -245,7 +245,7 @@
 - <a id="course-cs-55"></a>[MIT·计算结构](https://www.bilibili.com/BV197411s736) <img src="bilibili.svg" alt="Bilibili" height="16">
   > 探索计算机如何由基本电路和构件组成。
 
-- <a id="course-cs-25"></a>[南京大学·操作系统](https://space.bilibili.com/202224425/channel/collectiondetail?sid=192498) <img src="bilibili.svg" alt="Bilibili" height="16">
+- <a id="course-cs-25"></a>[南京大学·操作系统](https://space.bilibili.com/202224425/channel/collectiondetail?sid=192498) <img src="bilibili.svg" alt="Bilibili" height="16"> · [2026 春课程讲义与实验](https://jyywiki.cn/OS/2026/) <img src="icons/nju-mark.png" alt="Nanjing University" height="16"> · [2026 春官方录像合集](https://space.bilibili.com/202224425/lists/7587348) <img src="bilibili.svg" alt="Bilibili" height="16">
   > 跟随南京大学课程从底层设计与实验视角认识操作系统，理解进程、并发与资源管理机制。
 
 - <a id="course-cs-24"></a>[斯坦福·CS 107 计算机组成与系统](http://web.stanford.edu/class/cs107/) <img src="icons/stanford-seal.png" alt="Stanford" height="16">
@@ -485,7 +485,7 @@
 - <a id="course-ai-19"></a>[台大·李宏毅·生成对抗网络 GAN（2018）](https://www.youtube.com/watch?v=DQNNMiAP5lw&list=PLJV_el3uVTsMq6JEFPW35BCiOQTsoqwNw) <img src="youtube.svg" alt="YouTube" height="16">
   > 2018 年更新版 GAN 专题，探讨训练稳定性改进、条件生成与无监督转换方法。
 
-- <a id="course-ai-39"></a>[斯坦福 CS312·深度学习炼金术（2026 秋）](https://deep-learning-alchemy.github.io/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [官方第 1 讲：通过预测理解深度学习](https://www.youtube.com/watch?v=JLcCYvUawsM) <img src="youtube.svg" alt="YouTube" height="16"> · [官方第 8 讲：时序混合（LSTM、注意力与状态空间模型）](https://www.youtube.com/watch?v=9lrkGaHZbJk) <img src="youtube.svg" alt="YouTube" height="16">
+- <a id="course-ai-39"></a>[斯坦福 CS312·深度学习炼金术（2026 秋）](https://deep-learning-alchemy.github.io/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [官方第 1 讲：通过预测理解深度学习](https://www.youtube.com/watch?v=JLcCYvUawsM) <img src="youtube.svg" alt="YouTube" height="16"> · [官方第 8 讲：时序混合（LSTM、注意力与状态空间模型）](https://www.youtube.com/watch?v=9lrkGaHZbJk) <img src="youtube.svg" alt="YouTube" height="16"> · [官方录像与习题讲解合集](https://www.youtube.com/playlist?list=PLXRTcAYPI4AU) <img src="youtube.svg" alt="YouTube" height="16">
   > 从小规模预训练实验入手，练习在运行之前预测优化器和模型结构改动会带来什么结果。
 
 - <a id="course-ai-38"></a>[同济大学·AI for Math](https://www.bilibili.com/video/BV1pQP6zyEju/) <img src="bilibili.svg" alt="Bilibili" height="16"> <img src="icons/tongji-mark.png" alt="Tongji University" height="16">

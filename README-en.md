@@ -245,7 +245,7 @@ Within each topic, courses are sorted by English title. Different course version
 - <a id="course-cs-55"></a>[MIT · Computation Structures](https://www.bilibili.com/BV197411s736) <img src="bilibili.svg" alt="Bilibili" height="16">
   > Explore how computers are built from circuits and basic components.
 
-- <a id="course-cs-25"></a>[Nanjing University · Operating Systems](https://space.bilibili.com/202224425/channel/collectiondetail?sid=192498) <img src="bilibili.svg" alt="Bilibili" height="16">
+- <a id="course-cs-25"></a>[Nanjing University · Operating Systems](https://space.bilibili.com/202224425/channel/collectiondetail?sid=192498) <img src="bilibili.svg" alt="Bilibili" height="16"> · [Spring 2026 Notes and Labs](https://jyywiki.cn/OS/2026/) <img src="icons/nju-mark.png" alt="Nanjing University" height="16"> · [Spring 2026 Official Playlist](https://space.bilibili.com/202224425/lists/7587348) <img src="bilibili.svg" alt="Bilibili" height="16">
   > Learn operating system concepts and design principles from Nanjing University, covering processes, concurrency, and resource management.
 
 - <a id="course-cs-24"></a>[Stanford · CS 107 Computer Organization & Systems](http://web.stanford.edu/class/cs107/) <img src="icons/stanford-seal.png" alt="Stanford" height="16">
@@ -485,7 +485,7 @@ Within each topic, courses are sorted by English title. Different course version
 - <a id="course-ai-19"></a>[NTU · Hung-yi Lee · Generative Adversarial Networks (2018)](https://www.youtube.com/watch?v=DQNNMiAP5lw&list=PLJV_el3uVTsMq6JEFPW35BCiOQTsoqwNw) <img src="youtube.svg" alt="YouTube" height="16">
   > 2018 updated GAN series exploring training improvements, conditional generation, and distribution alignment.
 
-- <a id="course-ai-39"></a>[Stanford CS312 · Deep Learning Alchemy (Fall 2026)](https://deep-learning-alchemy.github.io/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [Official Lecture 1: Deep Learning by Prediction](https://www.youtube.com/watch?v=JLcCYvUawsM) <img src="youtube.svg" alt="YouTube" height="16"> · [Official Lecture 8: Time Mixing (LSTMs, Attention and SSMs)](https://www.youtube.com/watch?v=9lrkGaHZbJk) <img src="youtube.svg" alt="YouTube" height="16">
+- <a id="course-ai-39"></a>[Stanford CS312 · Deep Learning Alchemy (Fall 2026)](https://deep-learning-alchemy.github.io/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [Official Lecture 1: Deep Learning by Prediction](https://www.youtube.com/watch?v=JLcCYvUawsM) <img src="youtube.svg" alt="YouTube" height="16"> · [Official Lecture 8: Time Mixing (LSTMs, Attention and SSMs)](https://www.youtube.com/watch?v=9lrkGaHZbJk) <img src="youtube.svg" alt="YouTube" height="16"> · [Official playlist: Lectures and Quiz Reviews](https://www.youtube.com/playlist?list=PLXRTcAYPI4AU) <img src="youtube.svg" alt="YouTube" height="16">
   > Run small pretraining experiments and learn to predict how optimization and architecture changes affect the result.
 
 - <a id="course-ai-38"></a>[Tongji University · AI for Math](https://www.bilibili.com/video/BV1pQP6zyEju/) <img src="bilibili.svg" alt="Bilibili" height="16"> <img src="icons/tongji-mark.png" alt="Tongji University" height="16">
