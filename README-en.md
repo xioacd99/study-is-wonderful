@@ -8,7 +8,7 @@ Great courses across disciplines. Follow your curiosity.
 
 [🧭 Explore the learning map ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[164 courses](#目录-contents) · [10 subjects](#目录-contents) · [115 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
+[166 courses](#目录-contents) · [10 subjects](#目录-contents) · [115 articles](#技术博客-technical-blogs) · [Resource sources](#资源来源-sources) · [Suggest a resource](https://github.com/xioacd99/study-is-wonderful/issues) · [Contribute](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -22,7 +22,7 @@ Great courses across disciplines. Follow your curiosity.
 <a id="目录-contents"></a>
 <!-- TOC:START -->
 <p align="center">
-<a href="#数学-math">Math (26)</a> · <a href="#计算机科学-computer-science">Computer Science (57)</a> · <a href="#人工智能-artificial-intelligence">Artificial Intelligence (41)</a> · <a href="#经济学-economics">Economics (4)</a> · <a href="#物理学-physics">Physics (9)</a> · <a href="#心理学-psychology">Psychology (6)</a><br>
+<a href="#数学-math">Math (26)</a> · <a href="#计算机科学-computer-science">Computer Science (57)</a> · <a href="#人工智能-artificial-intelligence">Artificial Intelligence (43)</a> · <a href="#经济学-economics">Economics (4)</a> · <a href="#物理学-physics">Physics (9)</a> · <a href="#心理学-psychology">Psychology (6)</a><br>
 <a href="#社会科学-social-sciences">Social Sciences (4)</a> · <a href="#生物学-biology">Biology (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">Philosophy and Arts (5)</a> · <a href="#其他-others">Others (10)</a> · <a href="#技术博客-technical-blogs">Technical blogs (115)</a>
 </p>
 <!-- TOC:END -->
@@ -385,7 +385,7 @@ Within each topic, courses are sorted by English title. Different course version
   > Chelsea Finn introduces imitation learning, policy gradients, actor-critic methods, offline and model-based reinforcement learning, with applications to robots and large language models.
 
 - <a id="course-ai-37"></a>[Stanford CS329Z · Engineering AI Agents (Fall 2026)](https://cs329z.stanford.edu/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [Lecture 4: Tool Use and MCP](https://www.youtube.com/watch?v=s0S38lz6O7M) <img src="youtube.svg" alt="YouTube" height="16">
-  > Build retrieval, tool calling, and agent loops from scratch, then learn how to orchestrate, debug, and evaluate them. Lecture 4 uses MCP and other interfaces to show how models call tools and how to check whether they used them correctly.
+  > Build retrieval, tool calling, and agent loops from scratch, then learn how to orchestrate, debug, and evaluate them. Lecture 4 uses MCP and other interfaces to show how models call tools and how to check whether they used them correctly. The official schedule links 19 session recordings.
 
 - <a id="course-ai-26"></a>[Stanford · Reinforcement Learning](https://www.bilibili.com/BV1sb411s7eQ) <img src="bilibili.svg" alt="Bilibili" height="16">
   > Explore how an agent improves its decisions using feedback from its actions.
@@ -458,6 +458,12 @@ Within each topic, courses are sorted by English title. Different course version
 <a id="ai-编程与智能体--ai-programming-and-agents"></a>
 
 ### AI programming and agents
+
+- <a id="course-ai-42"></a>[CMU 11-768 · AI Agents (Fall 2026)](https://www.cs.cmu.edu/learn/) <img src="icons/cmu-seal.png" alt="Carnegie Mellon" height="16"> · [Lecture 1](https://www.youtube.com/watch?v=w05Mk2tjl_U) <img src="youtube.svg" alt="YouTube" height="16">
+  > Daniel Fried and Graham Neubig cover tool use, planning, and evaluation for AI agents. The first lecture is linked.
+
+- <a id="course-ai-43"></a>[Stanford CS193T · Thinking with AI (Fall 2026)](https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [Lecture 1](https://www.youtube.com/watch?v=I7zvCSGMkoc) <img src="youtube.svg" alt="YouTube" height="16">
+  > Cynthia Bailey teaches practical prompting, how to spot unreliable answers, and how to use AI in your own workflows. The official site includes assignments and lecture materials.
 
 - <a id="course-ai-41"></a>[Xiamen University · AI Programming and Agent Development (Ziyu Lin, Fall 2026)](https://dblab.xmu.edu.cn/post/ai-programming-agent-2026/) <img src="icons/xiamen-seal.png" alt="Xiamen University" height="16"> · [Companion MOOC (Bilibili)](https://www.bilibili.com/video/BV1Jmbo6BEen/) <img src="bilibili.svg" alt="Bilibili" height="16">
   > Starts with prompt-, specification-, and workflow-based AI coding, then builds simple agents with LangChain and LangGraph. Includes the official class page and companion MOOC link.

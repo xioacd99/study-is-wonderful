@@ -8,7 +8,7 @@
 
 [🧭 打开学习星图 ↗](https://xioacd99.github.io/study-is-wonderful/resource-map/) · [简体中文](README.md) · [English](README-en.md)
 
-[164 门课程](#目录-contents) · [10 个学科](#目录-contents) · [115 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
+[166 门课程](#目录-contents) · [10 个学科](#目录-contents) · [115 篇技术文章](#技术博客-technical-blogs) · [资源来源](#资源来源-sources) · [推荐资源](https://github.com/xioacd99/study-is-wonderful/issues) · [参与共建](https://github.com/xioacd99/study-is-wonderful/pulls)
 
 </div>
 
@@ -22,7 +22,7 @@
 <a id="目录-contents"></a>
 <!-- TOC:START -->
 <p align="center">
-<a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (41)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
+<a href="#数学-math">数学 (26)</a> · <a href="#计算机科学-computer-science">计算机科学 (57)</a> · <a href="#人工智能-artificial-intelligence">人工智能 (43)</a> · <a href="#经济学-economics">经济学 (4)</a> · <a href="#物理学-physics">物理学 (9)</a> · <a href="#心理学-psychology">心理学 (6)</a><br>
 <a href="#社会科学-social-sciences">社会科学 (4)</a> · <a href="#生物学-biology">生物学 (2)</a> · <a href="#哲学与艺术-philosophy-and-arts">哲学与艺术 (5)</a> · <a href="#其他-others">其他 (10)</a> · <a href="#技术博客-technical-blogs">技术博客 (115)</a>
 </p>
 <!-- TOC:END -->
@@ -385,7 +385,7 @@
   > Chelsea Finn 介绍模仿学习、策略梯度、Actor-Critic、离线与基于模型的强化学习，并讨论这些方法在机器人和大语言模型中的应用。
 
 - <a id="course-ai-37"></a>[斯坦福 CS329Z·AI 智能体工程（2026 秋季）](https://cs329z.stanford.edu/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [第 4 讲：工具调用与 MCP](https://www.youtube.com/watch?v=s0S38lz6O7M) <img src="youtube.svg" alt="YouTube" height="16">
-  > 从零搭建检索、工具调用和智能体循环，再学习如何编排、调试和评测这些组件。第 4 讲用 MCP 等接口说明模型怎样调用工具，以及如何判断它有没有用对。
+  > 从零搭建检索、工具调用和智能体循环，再学习如何编排、调试和评测这些组件。第 4 讲用 MCP 等接口说明模型怎样调用工具，以及如何判断它有没有用对。 官网课表列有 19 场授课录像。
 
 - <a id="course-ai-26"></a>[斯坦福·强化学习](https://www.bilibili.com/BV1sb411s7eQ) <img src="bilibili.svg" alt="Bilibili" height="16">
   > 了解智能体如何根据行动后的反馈改进决策。
@@ -458,6 +458,12 @@
 <a id="ai-编程与智能体--ai-programming-and-agents"></a>
 
 ### AI 编程与智能体
+
+- <a id="course-ai-42"></a>[CMU 11-768·AI 智能体（2026 秋季）](https://www.cs.cmu.edu/learn/) <img src="icons/cmu-seal.png" alt="Carnegie Mellon" height="16"> · [首讲](https://www.youtube.com/watch?v=w05Mk2tjl_U) <img src="youtube.svg" alt="YouTube" height="16">
+  > Daniel Fried 和 Graham Neubig 讲解智能体的工具调用、规划与评测。课程入口附首讲视频。
+
+- <a id="course-ai-43"></a>[斯坦福 CS193T·用 AI 思考（2026 秋季）](https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/) <img src="icons/stanford-seal.png" alt="Stanford" height="16"> · [首讲](https://www.youtube.com/watch?v=I7zvCSGMkoc) <img src="youtube.svg" alt="YouTube" height="16">
+  > Cynthia Bailey 用练习讲清如何写提示、判断模型什么时候不可靠，以及怎样把 AI 用进自己的工作流程。官网也提供作业和课件。
 
 - <a id="course-ai-41"></a>[厦门大学·AI 编程与智能体开发（林子雨，2026 秋）](https://dblab.xmu.edu.cn/post/ai-programming-agent-2026/) <img src="icons/xiamen-seal.png" alt="Xiamen University" height="16"> · [教材配套 MOOC（B站）](https://www.bilibili.com/video/BV1Jmbo6BEen/) <img src="bilibili.svg" alt="Bilibili" height="16">
   > 从提示词、规范和流程驱动的 AI 编程入手，用 LangChain 和 LangGraph 制作简单智能体。附官方课程主页和教材配套视频入口。
